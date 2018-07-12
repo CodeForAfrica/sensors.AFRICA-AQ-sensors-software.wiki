@@ -1,4 +1,4 @@
-> Previous page: [Pinout NodeMCU v2, v3](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/Pinouts-NodeMCU) - Next page: [Studies](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/Studies) 
+> Previous page: [Pinout NodeMCU v2, v3](Pinouts-NodeMCU) - Next page: [Studies](Studies) 
 
 [AM2302](https://github.com/opendata-stuttgart/meta/blob/master/files/AM2302.pdf) (entspricht DHT22) 
 [DHT22](https://github.com/opendata-stuttgart/meta/blob/master/files/DHT22.pdf) 

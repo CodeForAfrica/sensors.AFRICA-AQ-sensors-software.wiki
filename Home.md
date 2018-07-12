@@ -25,20 +25,6 @@
 <br>
 
 
-# Table of contents
-* [Components supply](Components-supply)
-* [Installing firmware](Installing-firmware)
-* [Assembly of components-(circuit)](Assembly-of-components-(circuit))
-* [Assembly of parts](Assembly-of-parts)
-* [Sensor configuration](Sensor-configuration)
-* [Registering with database](Registering-with-database)
-* [Links (data visualisation, sensor data)](Links-(data-visualisation,-sensor-data))
-* [APIs](APIs)
-* [NodeMCU Pinouts v2, v3](NodeMCU-Pinouts-v2,-v3)
-* [Data sheet, specifications](Data-sheet,-specifications)
-* [Studies](Studies)
-* [Similar projects](Similar-projects)
-
 # Status
 > :construction: _How do we track current sensors status?_
 

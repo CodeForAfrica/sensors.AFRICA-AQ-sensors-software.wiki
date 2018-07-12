@@ -1,8 +1,8 @@
-> Previous page: [entry in the database](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/entry-in-our-database)
+> Previous page: [Entry in the database](Entry-to-our-database)
   
-### pages of the project
-Official project homepage: (http://luftdaten.info)
-Archive of readings: (http://archive.luftdaten.info)
+### Pages of the project
+Official project homepage: (http://sensors.africa)
+Archive of readings: (http://archive.sensors.africa)
   
 ### Map displays
 Official map presentation: (http://opendata-stuttgart.github.io/feinstaub-map/)

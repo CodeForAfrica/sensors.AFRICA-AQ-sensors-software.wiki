@@ -1,6 +1,6 @@
 > Previous page: [Sensor configuration](Configuration-of-sensors) - Next page: [Links (Graphics, Sensor infos)](Links-(data-visualisation,-sensor-data))
 
-## entry in our database
+## Entry in our database
 
 For the entry of a sensor into the database we need some information. This information is for internal use only and will not be published. The GPS data is rounded to a resolution of about 100m.
 

@@ -1,23 +1,23 @@
-# Pages
+# Table of contents
 
-* [sensors.AFRICA Introduction](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki)
-* [Sources of supply items](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/Components-supply)
-* [Installing firmware ](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/Installing-firmware)
-* [Component Assembly(Circuit)](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/Assembly-of-Components-(circuit))
-* [Assembling Components(Assembling parts)](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/Assembly-of-parts)
-* [Sensor configuration](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/Sensor-configuration)
-* [Entry in the database](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/Registering-with-database)
-* [Links(Graphics, Sensor Info)](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/Links-(data-visualisation,-sensor-data))
+* [sensors.AFRICA Introduction](/)
+* [Sources of supply items](Components-supply)
+* [Installing firmware ](Installing-firmware)
+* [Assembling Components(Assembling parts)](Assembly-of-parts)
+* [Component Assembly(Circuit)](Assembly-of-Components-(circuit))
+* [Sensor configuration](Sensor-configuration)
+* [Entry in the database](Entry-to-our-database)
+* [Links(Graphics, Sensor Info)](Links-(data-visualisation,-sensor-data))
 
 # Documentation
-* [APIs](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/APIs)
-* [NodeMCU Pinouts v2, v3](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/Pinouts-NodeMCU)
-* [Datasheets, Specifications](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/Datasheets)
-* [Connection of additional sensors and hardware](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/Connection-of-other-sensors)
-* [Send Air Quality Data](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/Send-Air-Data)
-* [Studies](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/Studies)
-* [Similar projects](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/Similar-projects)
-* [Humidity Correction](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/HumidityCorrection)
+* [APIs](APIs)
+* [NodeMCU Pinouts v2, v3](Pinouts-NodeMCU)
+* [Datasheets, Specifications](Datasheets)
+* [Connection of additional sensors and hardware](Connection-of-other-sensors)
+* [Send Air Quality Data](Send-Air-Data)
+* [Studies](Studies)
+* [Similar projects](Similar-projects)
+* [Humidity Correction](HumidityCorrection)
   
 # Logs
   

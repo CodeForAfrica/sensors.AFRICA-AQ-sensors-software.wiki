@@ -1,4 +1,4 @@
-> Previous page: [Home](Home) | Next page: [Installing firmware](Installing-firmware)
+> Previous page: [Home](Home) - Next page: [Installing firmware](Installing-firmware)
 
 # Weather protection
 * **Bends**: It might be difficult to find the _[Marley Silent HT Rohr-Bogen (DN 75 87°)](https://www.google.com/search?q=Marley+Silent+HT+Rohr-Bogen+(DN+75+87%C2%B0)&tbm=isch)_ in your country. Try to find two affordable bends with similar specs. With the SDS011 being the widest component to be fitted, it might be useful to visit your hardware store with the [assembled parts](EN-Assembly-of-parts), because the diameters often do not take the narrow (inside) end into account. 
