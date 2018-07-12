@@ -1,56 +1,35 @@
-Language: [EN](EN-Home)
+Language: [DE](/opendata-stuttgart/meta/wiki)
 
-| | nächste Seite |
+| | Next page |
 |---|---|
-||[Bezugsquellen Einzelteile](/opendata-stuttgart/meta/wiki/Bezugsquellen-Einzelteile)|
+||[Components supply](Components-supply)|
 
-# ZIEL
+# Goal
+To provide a cheap and easy [particulate matter](https://en.wikipedia.org/wiki/Particulates) sensor build. To measure air quality as a truly grass roots citizen science project. https://luftdaten.info/en/home-en/
 
-Das Ziel ist es einen massentauglichen Feinstaubsensor zu bauen.
-Dieser soll via freifunk seine Messwerte zu einem zentralen Server schicken, um eine bessere Datenabdeckung der Feinstaubbelastung unserer Umgebung zu erhalten. 
-Homepage: http://luftdaten.info/  
-  
-# INHALT  
-
-* [Bezugsquellen Einzelteile](/opendata-stuttgart/meta/wiki/Bezugsquellen-Einzelteile)  
-* [Firmware einspielen](/opendata-stuttgart/meta/wiki/Firmware-einspielen)
-* [Zusammenbau der Komponenten (Schaltung)](/opendata-stuttgart/meta/wiki/Zusammenbau-der-Komponenten-(Schaltung))  
-* [Zusammenbau der Komponenten (Montage Einzelteile)](/opendata-stuttgart/meta/wiki/Zusammenbau-der-Komponenten-(Montage-Einzelteile))
-* [Sensor-Konfiguration](/opendata-stuttgart/meta/wiki/Konfiguration-der-Sensoren)
-* [Eintrag in der Datenbank](/opendata-stuttgart/meta/wiki/Eintrag-in-unsere-Datenbank)
-* [Links (Grafiken, Sensor-Infos)](/opendata-stuttgart/meta/wiki/Links-(Grafiken,-Sensor-Infos))
-* [APIs](/opendata-stuttgart/meta/wiki/APIs)
-* [NodeMCU Pinouts v2, v3](/opendata-stuttgart/meta/wiki/Pinouts-NodeMCU-v2,-v3)
-* [Datenblätter, Spezifikationen](/opendata-stuttgart/meta/wiki/Datenbl%C3%A4tter-Spezifikationen)
-* [Studien](/opendata-stuttgart/meta/wiki/Studien)
-* [ähnliche Projekte](/opendata-stuttgart/meta/wiki/%C3%A4hnliche-Projekte)
+# Table of contents
+* [Components supply](EN-Components-supply)
+* [Installing firmware](EN-Installing-firmware)
+* [Assembly of components-(circuit)](EN-Assembly-of-components-(circuit))
+* [Assembly of parts](EN-Assembly-of-parts)
+* [Sensor configuration](EN-Sensor-configuration)
+* [Registering with database](EN-Registering-with-database)
+* [Links (data visualisation, sensor data)](EN-Links-(data-visualisation,-sensor-data))
+* [APIs](EN-APIs)
+* [NodeMCU Pinouts v2, v3](EN-NodeMCU-Pinouts-v2,-v3)
+* [Data sheet, specifications](EN-Data-sheet,-specifications)
+* [Studies](EN-Studies)
+* [Similar projects](EN-Similar-projects)
 
 # Status
+https://github.com/opendata-stuttgart/meta/issues
 
-->  https://github.com/opendata-stuttgart/meta/issues
+# Components
+See [Assembly of parts](EN-Assembly-of-parts). 
 
-# Für einen Sensor empfohlene Bauteile
+**Recommended**: NodeMCU ESP8266 (WLAN/CPU), SDS011 (PM sensor), USB power supply and flat micro USB cable, jumper wires, cable ties, drainage pipe bends. 
 
-* Entwicklerboard: NodeMCU ESP8266, (WLAN, Prozessor)  
-* Sensor: SDS011 Feinstaub messen, (vorherigess Modell PPD42NS)
-* Verbindungskäbelchen: 8x Dupont Kabelbrücken, 20cm, Buchse/Buchse  
-* Stromversorgung: Steckernetzteil mit USB 2.0 Buchse, 5V, 1A (Minimum)
-* USB-Kabel: USB 2.0-Stecker auf Micro-USB Stecker z.B: flach 3m, (7m Maximum)
-  * (Alternativ USB/Handy-Netzteil mit MicroUSB-Anschluss oder Akku)
-* Spannungsregelung (3.3V & 5V)
-* Wetterschutz: Gehäuse aus zwei Marley Silent HT Rohr-Bogen (DN 75 87°)
-* Schutz vor Tierchen: Luftdurchlässiges Netz/Gitter, das die Rohrbogen abschließt
-* Plastikschlauch, z.B. aus PVC, ca. 20cm, Innen-Durchmesser mindestens 6mm, möglichst nicht transparent
-* Hilfreich: Kabelbinder 2-3 Stück (Länge und Breite?), Gaffatape, Heißklebepistole.
+**Optional**: DHT22 (temperature/humidity), BME280 (barometer/temperature/humidity), MQ135 (gas sensor - CO<sub>2</sub>, benzene etc.)
 
-[Weitere Informationen zu Bauteilen und Bezugsquellen](https://github.com/opendata-stuttgart/meta/wiki/Bezugsquellen-Einzelteile)
-
-## optionale Bauteile
-
-* Sensor: DHT22, Temperatur und Luftfeuchtigkeit messen (alternativ SHT xx)
-* Sensor: BME280, Luftdruck, Temperatur, Feuchtigkeit messen
-* Sensor: MQ135, Gas-Messung (CO2, etc.)
-
-Zum programmieren:
-*  FTDI USB-RS232-Schnittstelle (3.3V/5V Quelle aus USB + Serial)
+![Overview of components](/opendata-stuttgart/meta/raw/master/images/zusammenbau/1_-_alle_Teile.jpg)
 

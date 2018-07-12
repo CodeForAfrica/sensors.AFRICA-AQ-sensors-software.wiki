@@ -1,18 +1,18 @@
-Beim Besuch des Forschungszentrums Jülich hat Dr. Ulrich Bundkte mir die Funktionsweise des Sensors etwas genauer erklärt.
+During a visit to Forschungszentrum Jülich, Dr. Ing. Ulrich Bundkte explained the functioning of the sensor a bit more precisely.
 
-Der Sensor misst eigentlich die Trübung der Luft unabhängig von der Partikelgröße. Dabei wird eine Steulichtmessung über ein (zugegeben relativ kleines, wenige mm³ großes) Volumen. Prinzipbedingt kann dabei keine Aussage über die genaue Partikelanzahl oder -größe getroffen werden. Lediglich die untere Partikelgrößengrenze kann durch die Wellenlänge der verwendeten Lichtquelle abgeschätzt werden. Bei unseren Sensoren liegt die Wellenlänge im infraroten Bereich, wahrscheinlich bei ca. 940 nm, da LEDs mit dieser Wellenlänge am günstigsten zu beschaffen sind auf Grund der Verwendung in vielen anderen Bereichen wie z.B. Fernbedienungen. Bei Partikeln kleiner der Wellenlänge nimmt dann die Stärke des reflektierten Lichtes als Funktion des Partikelvolumens ab.
+The sensor actually measures the turbidity of the air regardless of the particle size. In this case, a Steulichtmessung over a (admitted relatively small, few mm³ large) volume. Due to the principle, no statement can be made about the exact particle number or size. Only the lower particle size limit can be estimated by the wavelength of the light source used. For our sensors, the wavelength is in the infrared range, probably around 940 nm, because LEDs of this wavelength are most convenient to use because of their use in many other areas, such as those in the US. Remote controls. For particles smaller than the wavelength, the intensity of the reflected light then decreases as a function of the particle volume.
 
-Es werden 2 Arten der Streulichtmessung unterschieden. Zum einen die Messung im Winkel von 90° zur Lichtquelle (Seitwärtsstreuung) und die Messung im Winkel von 12° zu Lichtquelle (Vorwärtsstreuung). Die Vorwärtsstreuung reagiert empfindlicher auf größere Partikel, die Seitwärtsstreuung empfindlicher auf kleine. Wenn beide Messwerte vorliegen, kann auch eine quantitative Aussage über das Verhältnis großer zu kleiner Partikel getroffen werden.
+There are two types of scattered light measurement. On the one hand, the measurement at an angle of 90 ° to the light source (sideways scattering) and the measurement at an angle of 12 ° to the light source (forward scattering). The forward scattering is more sensitive to larger particles, the sideways scattering more sensitive to small particles. If both measured values ​​are available, a quantitative statement about the ratio of large to small particles can also be made.
 
-Der Sensor PPD42NS misst jedoch nur einen Wert aus einer Position zwischen diesen beiden Messmethoden. Damit kann er zwar relativ gleichmäßig die Lufttrübung über einen breiten Bereich an Partikelgrößen messen. Grundsätzlich ist aber durch das Messverfahren eine Unterscheidung zwischen PM1 und PM2.5 nicht möglich.
+However, the PPD42NS sensor measures only one value from a position between these two measurement methods. He is thus able to measure air turbidity relatively evenly over a wide range of particle sizes. Basically, however, a distinction between PM1 and PM2.5 is not possible by the measuring method.
 
-Da die Streuung auch noch vom Material der Partikel abhängt, wird eine Angabe von Partikeln pro Volumen ebenfalls nur als Schätzung möglich sein.
+Since the scattering also depends on the material of the particles, an indication of particles per volume will also be possible only as an estimate.
 
-Die durch die Kurve in der Spezifikation angegebene Partikelzahl  bezieht sich im Grunde genommen auf eine vom Hersteller normierte "Luft" und müsste eigentlich jedesmal neu ermittelt werden.
+The number of particles indicated by the curve in the specification basically refers to an "air" normalized by the manufacturer and would actually have to be recalculated each time.
 
-ABER: Für eine vergleichende Messung (mit z.B. einem oder mehreren Sensoren direkt bei offiziellen Messstationen) ist das Funktionsprinzip durchaus tauglich. Qualitative Aussagen sollten sich durchaus treffen lassen, quantitative Angaben wären aber eher Spekulationen.
+BUT: For a comparative measurement (with for example one or more sensors directly at official measuring stations) the functional principle is quite suitable. Qualitative statements should be quite acceptable, but quantitative information would rather be speculation.
 
 PPD42NS <-> SDS011:
-Das grundsätzliche Funktionsprinzip des SDS011 dürfte dem des PPD42NS entsprechen. Prüfen ließe sich dies nur durch ein Zerlegen des Sensors.
+The basic operating principle of the SDS011 should correspond to that of the PPD42NS. This could only be tested by disassembling the sensor.
 
-Beim Vergleich PPD42NS zu SDS011 lässt sich sagen, das der SDS011 deutlich verlässlichere Werte liefert. Durch den eingebauten Ventilator wird ein größeres und vor allem über die Zeit stabileres Volumen untersucht. Die Reaktion auf Änderungen der Partikelmenge ist gut. Der PPD42NS produziert zum Teil deutliches Rauschen und reagiert träger.
+When comparing PPD42NS to SDS011, it can be said that the SDS011 provides significantly more reliable values. The built-in fan inspects a larger and, above all, more stable volume over time. The response to changes in the amount of particles is good. The PPD42NS produces partly clear noise and reacts slower.

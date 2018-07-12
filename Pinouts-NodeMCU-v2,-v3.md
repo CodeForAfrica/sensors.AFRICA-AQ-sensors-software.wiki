@@ -1,14 +1,13 @@
-vorherige Seite: [APIs](/opendata-stuttgart/meta/wiki/APIs) - nächste Seite: [Datenblätter, Spezifikationen](/opendata-stuttgart/meta/wiki/Datenbl%C3%A4tter-Spezifikationen)  
+previous page: [APIs] (/ opendata-stuttgart / meta / wiki / APIs) - next page: [Datasheets, Specifications] (/ opendata-stuttgart / meta / wiki / Datenbl% C3% A4tter specifications)
 
-**Ergänzung zum Pinout:**  
-Bei den NodeMCUs v3 steht VIN wirklich als Eingang. Dort kann die NodeMCU mit 5V versorgt werden. Es ist nicht mehr möglich, dort die Spannung des USB-Anschlusses abzufassen, wie dies noch bei Version 2 möglich war. Für unser Projekt ist daher die 5V-Leitung des Sensors (PPD42NS oder SDS011) an VU (direkt neben dem aufgelöteten ESP8266) anzuschließen.  
+** Addition to the pinout: **
+For NodeMCUs v3, VIN is really the input. There, the NodeMCU can be supplied with 5V. It is no longer possible to write the voltage of the USB port there, as was possible with version 2. For our project, therefore, connect the 5V line of the sensor (PPD42NS or SDS011) to VU (next to the soldered ESP8266).
 
-# NodeMCU v2  
-![Pinout NodeMCU v2](/opendata-stuttgart/meta/raw/master/files/esp8266-nodemcu-dev-kit-v2-pins.jpg)  
-  
-# NodeMCU v3  
+# NodeMCU v2
+! [Pinout NodeMCU v2] (/ opendata-stuttgart / meta / raw / master / files / esp8266-nodemcu-dev-kit-v2-pins.jpg)
+  
+# NodeMCU v3
 
-Man nehme bei diesen Boards VU (V USB) für 5 Volt.
+Take these boards VU (V USB) for 5 volts.
 
-![Pinout NodeMCU v3](/opendata-stuttgart/meta/raw/master/files/esp8266-nodemcu-dev-kit-v3-pins.jpg)  
-  
+! [Pinout NodeMCU v3] (/ opendata-stuttgart / meta / raw / master / files / esp8266-nodemcu-dev-kit-v3-pins.jpg)

@@ -1,76 +1,24 @@
-# Seiten
+# Pages
 
-* [Wiki home](/opendata-stuttgart/meta/wiki), [EN](EN-Home)
-* [Bezugsquellen Einzelteile](/opendata-stuttgart/meta/wiki/Bezugsquellen-Einzelteile), [EN](EN-Components-supply)
-* [Firmware einspielen](/opendata-stuttgart/meta/wiki/Firmware-einspielen), [EN](EN-Installing-firmware)
-* [Zusammenbau der Komponenten (Schaltung)](/opendata-stuttgart/meta/wiki/Zusammenbau-der-Komponenten-(Schaltung)), [EN](EN-Assembly-of-components-(circuit)) 
-* [Zusammenbau der Komponenten (Montage Einzelteile)](/opendata-stuttgart/meta/wiki/Zusammenbau-der-Komponenten-(Montage-Einzelteile)), [EN](EN-Assembly-of-parts)
-* [Sensor-Konfiguration](/opendata-stuttgart/meta/wiki/Konfiguration-der-Sensoren), [EN](EN-Sensor-configuration)
-* [Eintrag in der Datenbank](/opendata-stuttgart/meta/wiki/Eintrag-in-unsere-Datenbank), [EN](EN-Registering-with-database)
-* [Links (Grafiken, Sensor-Infos)](/opendata-stuttgart/meta/wiki/Links-(Grafiken,-Sensor-Infos)), [EN](EN-Links-(data-visualisation,-sensor-data))
-  
-# Dokumentation
-* [APIs](/opendata-stuttgart/meta/wiki/APIs)
-* [Anschluss weitere Sensoren und Hardware](/opendata-stuttgart/meta/wiki/Anschluss-weiterer-Sensoren-und-Hardware)
-* [Senden an Luftdaten.info (z.B. mit Raspberry Pi)](/opendata-stuttgart/meta/wiki/Senden-an-Luftdaten.info-(z.B.-mit-Raspberry-Pi))
-* [NodeMCU Pinouts v2, v3](/opendata-stuttgart/meta/wiki/Pinouts-NodeMCU-v2,-v3)
-* [Datenblätter, Spezifikationen](/opendata-stuttgart/meta/wiki/Datenbl%C3%A4tter-Spezifikationen)
-* [Studien](/opendata-stuttgart/meta/wiki/Studien)
-* [ähnliche Projekte](/opendata-stuttgart/meta/wiki/%C3%A4hnliche-Projekte)
-* [Korrektur Luftfeuchte](/opendata-stuttgart/meta/wiki/Luftfeuchte-Korrektur)
-  
-# Protokolle
-* [[2018-07-24|]] Stadtbücherei
-* [[2018-07-10|]] Shackspace
-* [[2018-06-26|]] Stadtbücherei
-* [[2018-06-12|]] Shackspace
-* [[2018-05-22|]] Stadtbücherei
-* [[2018-05-08|]] Shackspace
-* [[2018-04-24|]] Stadtbücherei
-* [[2018-04-10|]] Shackspace
-* [[2018-03-27|]] Stadtbücherei
-* [[2018-03-13|]] Shackspace
-* [[2018-03-03|]] Open Data Day 2018
-* [[2018-02-27|]] Stadtbücherei
-* [[2018-02-13|]] Shackspace
-* [[2018-01-23|]] Stadtbücherei
-* [[2018-01-09|]] Shackspace
-* [[2017-12-26|]] Stadtbücherei
-* [[2017-12-12|]] Shackspace
-* [[2017-11-28|]] Stadtbücherei
-* [[2017-11-14|]] Shackspace
-* [[2017-10-24|]] Stadtbücherei
-* [[2017-10-10|]] Shackspace
-* [[2017-09-26|]] Stadtbücherei
-* [[2017-09-12|]] Shackspace
-* [[2017-08-22|]] Stadtbücherei
-* [[2017-08-08|]] Shackspace
-* [[2017-07-25|]] Stadtbücherei
-* [[2017-07-11|]] Shackspace
-* [[2017-06-27|]] Stadtbücherei
-* [[2017-06-13|]] Shackspace
-* [[2017-05-23|]] Stadtbücherei
-* [[2017-05-09|]] Shackspace
-* [[2017-04-25|]] Stadtbücherei
-* [[2017-04-11|]] Shackspace
-* [[2017-03-28|]] Stadtbücherei
-* [[2017-03-14|]] Shackspace
-* [[2017-03-04|]] Open Data Day 2017
-* [[2017-02-28|]] Stadtbücherei
-* [[2017-02-14|]] Shackspace
-* [[2017-01-24|]] Stadtbücherei
-* [[2017-01-10|]] Shackspace
-* [[2016-12-20|]] Stadtbücherei
-* [[2016-12-13|]] Shackspace
-* [[2016-11-22|]] Stadtbücherei
-* [[2016-11-08|]] Shackspace
-* [[2016-10-25|]] Stadtbücherei
-* [[2016-10-11|]] Shackspace
-* [[2016-09-27|]] Stadtbücherei
-* [[2016-09-13|]] Shackspace
-* [[2016-08-23|]] Stadtbücherei
-* [[2016-08-09|]] Shackspace
-* [[2016-07-26|]] Stadtbücherei
-* [[2016-07-12|]] Shackspace
-  
-for more, see [[Protokolle]]
+* [Wiki home] (/ opendata-stuttgart / meta / wiki), [EN] (EN-Home)
+* [Sources of supply items] (/ opendata-stuttgart / meta / wiki / reference sources items), [EN] (EN-Components-supply)
+* [Firmware import] (/ opendata-stuttgart / meta / wiki / firmware-import), [EN] (EN-installing-firmware)
+* [Component Assembly (Circuit)] (/ opendata-stuttgart / meta / wiki / Assembly-of-Components (Circuit)), [EN] (EN-Assembly-of-components- (circuit))
+* [Assembling Components (Assembling Items)] (/ opendata-stuttgart / meta / wiki / Assembling Components (Assembling Items)), [EN] (EN-Assembly-of-parts)
+* [Sensor configuration] (/ opendata-stuttgart / meta / wiki / configuration-of-sensors), [EN] (EN-sensor-configuration)
+* [Entry in the database] (/ opendata-stuttgart / meta / wiki / entry-in-our-database), [EN] (EN-Registering-with-database)
+* [Links (Graphics, Sensor Info)] (/ opendata-stuttgart / meta / wiki / Left- (Graphics, Sensor Info)), [EN] (EN-Links- (data-visualization, -sensor-data ))
+  
+# Documentation
+* [APIs] (/ opendata-stuttgart / meta / wiki / APIs)
+* [Connection of additional sensors and hardware] (/ opendata-stuttgart / meta / wiki / connection-further-sensor-and-hardware)
+* [Send to Luftdaten.info (e.g., with Raspberry Pi)] (/ opendata-stuttgart / meta / wiki / Send-to-Air-data.info- (e.g., with-Raspberry-Pi))
+* [NodeMCU Pinouts v2, v3] (/ opendata-stuttgart / meta / wiki / Pinouts-NodeMCU-v2, -v3)
+* [Datasheets, Specifications] (/ opendata-stuttgart / meta / wiki / Data Sheet% C3% A4tter Specifications)
+* [Studies] (/ opendata-stuttgart / meta / wiki / Studies)
+* [similar projects] (/ opendata-stuttgart / meta / wiki /% C3% similar projects)
+* [Humidity Correction] (/ opendata-stuttgart / meta / wiki / Humidity Correction)
+  
+# Logs
+  
+for more, see [[Protocols]]

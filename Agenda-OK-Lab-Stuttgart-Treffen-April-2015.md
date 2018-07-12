@@ -1,41 +1,41 @@
-# OK-Lab-Stuttgart Feinstaub-Sensor
+# OK-Lab-Stuttgart fine dust sensor
 
 http://www.meetup.com/OK-Lab-Stuttgart-Meet-Up/events/221388213/
 
 ## Agenda
 
-* aktueller Stand Hardware:
+* current status Hardware:
 
-  - Prototyp mit PPD42NS + Arduino Leonardo + Raspberry
-  - ESP8266-Experimente (für Minimierung / billiger machen)
-  - weitere Sensoren (2 andere Feinstaub-Sensor-Typen; Temperatur; Luftfeuchtigkeit; Luftqualität (MQ 135); Regen; Wind)
-  - Outdoortauglichkeit (Regenfest, Hitze, Kälte, ...)
+  - Prototype with PPD42NS + Arduino Leonardo + Raspberry
+  - ESP8266 experiments (for minimization / make cheaper)
+  - other sensors (2 other particulate matter sensor types; temperature; humidity; air quality (MQ 135); rain; wind)
+  - outdoor fitness (rain, heat, cold, ...)
 
-* aktueller Stand Software:
+* current version of software:
 
-  - API unter https://api.dusti.xyz/ läuft und speichert Daten
+  - API at https://api.dusti.xyz/ runs and stores data
 
-* Webseite: http://www.dusti.xyz
+* Website: http://www.dusti.xyz
 
-  - Was soll drauf?
-  - Wer macht es?
-  - sollte hip aussehen. z.b. https://smartcitizen.me/
+  - What's on it?
+  - Who does it?
+  - should look hip. for example https://smartcitizen.me/
 
-* Finanzierung / Verteilung
+* Financing / distribution
 
-  - Gewährleistung
-  - Import/Export von Bauteilen aus Asien
-  - nicht sinnvoll als Privatperson, besser Verein/Firma
-  - CE-Zertifizierung!
-  - Elektroschrottverordnung
-  - weitere Alternative einen kommerziellen Distributor finden, der das vielleicht auch als Bausatz macht. i.e. Pollin, Watterott, ...
+  - Warranty
+  - Import / export of components from Asia
+  - not useful as a private person, better club / company
+  - CE certification!
+  - Electronic waste ordinance
+  - find another alternative, a commercial distributor, which perhaps makes it as a kit. i.e. Pollin, Watterott, ...
 
-* Wissenschaftliche Basisarbeit
+* Basic scientific work
 
-  - Zusammentragen von Papers, Berichten, anderen Experimenten
-    - [Blog von David Holstius](http://www.davidholstius.com/) von der UC Berkeley, der auch Feinstaubmessgeraete mit dem PPD42NS gebaut hat und in seiner Dissertation diese mit teuren Varianten vergleicht.
-  - Zusammenschreiben des aktuellen Zustandes
+  - Gathering papers, reports, other experiments
+    - [Blog by David Holstius] (http://www.davidholstius.com/) by UC Berkeley, who also built fine dust gauges with the PPD42NS and compares them to expensive versions in his dissertation.
+  - Write the current state
 
-* Vorstellung des Projekts bei [„BaWü-Labs GO!“](http://mwk.baden-wuerttemberg.de/de/forschung/forschungspolitik/wissenschaft-fuer-nachhaltigkeit/oeffentliche-veranstaltung-wissenschaft-fuer-nachhaltigkeit/)
+* Presentation of the project at ["BaWü-Labs GO!"] (Http://mwk.baden-wuerttemberg.de/de/forschung/forschungspolitik/wissenschaft-fuer-nachhaltigkeit/oeffentliche-veranstaltung-wissenschaft-fuer-nachhaltigkeit/)
 
-* Mithilfe generell erwünscht!
+* Generally welcome!
