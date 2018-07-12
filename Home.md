@@ -6,24 +6,24 @@
 To provide a cheap and easy [particulate matter](https://en.wikipedia.org/wiki/Particulates) sensor build. To measure air quality as a truly grass roots citizen science project. https://luftdaten.info/en/home-en/
 
 # Table of contents
-* [Components supply](EN-Components-supply)
-* [Installing firmware](EN-Installing-firmware)
-* [Assembly of components-(circuit)](EN-Assembly-of-components-(circuit))
-* [Assembly of parts](EN-Assembly-of-parts)
-* [Sensor configuration](EN-Sensor-configuration)
-* [Registering with database](EN-Registering-with-database)
-* [Links (data visualisation, sensor data)](EN-Links-(data-visualisation,-sensor-data))
-* [APIs](EN-APIs)
-* [NodeMCU Pinouts v2, v3](EN-NodeMCU-Pinouts-v2,-v3)
-* [Data sheet, specifications](EN-Data-sheet,-specifications)
-* [Studies](EN-Studies)
-* [Similar projects](EN-Similar-projects)
+* [Components supply](Components-supply)
+* [Installing firmware](Installing-firmware)
+* [Assembly of components-(circuit)](Assembly-of-components-(circuit))
+* [Assembly of parts](Assembly-of-parts)
+* [Sensor configuration](Sensor-configuration)
+* [Registering with database](Registering-with-database)
+* [Links (data visualisation, sensor data)](Links-(data-visualisation,-sensor-data))
+* [APIs](APIs)
+* [NodeMCU Pinouts v2, v3](NodeMCU-Pinouts-v2,-v3)
+* [Data sheet, specifications](Data-sheet,-specifications)
+* [Studies](Studies)
+* [Similar projects](Similar-projects)
 
 # Status
 https://github.com/opendata-stuttgart/meta/issues
 
 # Components
-See [Assembly of parts](EN-Assembly-of-parts). 
+See [Assembly of parts](Assembly-of-parts). 
 
 **Recommended**: NodeMCU ESP8266 (WLAN/CPU), SDS011 (PM sensor), USB power supply and flat micro USB cable, jumper wires, cable ties, drainage pipe bends. 
 
