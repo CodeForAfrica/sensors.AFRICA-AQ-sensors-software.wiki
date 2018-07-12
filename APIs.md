@@ -1,4 +1,4 @@
-> Next page: [Pinouts NodeMCU v2, v3](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/Pinouts-NodeMCU)
+> Next page: [Pinouts NodeMCU v2, v3](Pinouts-NodeMCU)
 
 ### API Air Data.info (aka dusti.api)
 The API accepts the sensor data and serves as the basis for the graphical display on http://map.aq.sensors.africa. In addition, the data of the "public" sensors are exported once a day (around 8:00 am) as CSV and made available at https://archive.sensors.africa/.

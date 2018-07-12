@@ -1,4 +1,4 @@
-previous page: [Assembly of Components(Assembly Items)](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/ wiki / Assembly Components(Assembly Items)) - next page: [entry in the database](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/ wiki / entry-in-our-database)
+> Previous page: [Assembly of Components(Assembly Items)](Assembly-of-parts) - Next page: [entry in the database](entry-in-our-database)
 
 [For those who have a pre-programmed sensor](# per-wifi-config)
 [For those who are flashing their NodeMCU themselves](# in-software-sourcecode)

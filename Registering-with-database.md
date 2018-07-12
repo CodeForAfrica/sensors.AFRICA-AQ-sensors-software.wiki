@@ -1,4 +1,4 @@
-previous page: [Sensor configuration] (CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki / Configuration-of-sensors) - next page: [Links (Graphics, Sensor infos)] (CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki / Left- (graphics, sensor-information))
+> Previous page: [Sensor configuration](Configuration-of-sensors) - Next page: [Links (Graphics, Sensor infos)](Links-(data-visualisation,-sensor-data))
 
 ## entry in our database
 
