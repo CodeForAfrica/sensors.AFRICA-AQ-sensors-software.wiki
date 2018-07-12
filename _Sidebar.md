@@ -1,6 +1,6 @@
 # Table of contents
 
-* [sensors.AFRICA Introduction](/)
+* [sensors.AFRICA Introduction](Home)
 * [Sources of supply items](Components-supply)
 * [Installing firmware ](Installing-firmware)
 * [Assembling Components(Assembling parts)](Assembly-of-parts)
