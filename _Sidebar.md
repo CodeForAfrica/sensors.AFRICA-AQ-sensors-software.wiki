@@ -11,10 +11,10 @@
 
 # Documentation
 * [APIs](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/APIs)
-* [Connection of additional sensors and hardware](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/Connection-of-other-sensors)
-* [Send Air Quality Data](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/Send-Air-Data)
 * [NodeMCU Pinouts v2, v3](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/Pinouts-NodeMCU)
 * [Datasheets, Specifications](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/Datasheets)
+* [Connection of additional sensors and hardware](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/Connection-of-other-sensors)
+* [Send Air Quality Data](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/Send-Air-Data)
 * [Studies](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/Studies)
 * [Similar projects](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/Similar-projects)
 * [Humidity Correction](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/HumidityCorrection)
