@@ -1,15 +1,15 @@
-> Previous page: [Assembly of Components(Assembly Items)](Assembly-of-parts) - Next page: [Entry in the database](Entry-to-our-database)
+> Previous page: [Assembly of parts](Assembly-of-parts) - Next page: [Entry in the database](Entry-to-our-database)
 
-[For those who have a pre-programmed sensor](# per-wifi-config)
-[For those who are flashing their NodeMCU themselves](# in-software-sourcecode)
-[Clear the configuration](# clear-the-configuration)
-[Flowchart of configuration](# flowchart-of-configuration)
+[For those who have a pre-programmed sensor](#per-wifi-config)
+[For those who are flashing their NodeMCU themselves](#in-software-sourcecode)
+[Clear the configuration](#clear-the-configuration)
+[Flowchart of configuration](#flowchart-of-configuration)
 
 ### By WifiConfig
   
-[PC / Notebook(Windows)](# on-pc - notebook-windows)
-[PC / Notebook(MacOS)](# on-pc - notebook-macos)
-[Cell Phone(Android)](# with-the-mobile-android)
+[PC / Notebook(Windows)](#on-pc - notebook-windows)
+[PC / Notebook(MacOS)](#on-pc - notebook-macos)
+[Cell Phone(Android)](#with-the-mobile-android)
 
 If the particulate matter sensor can not connect to the preconfigured WLAN, the sensor itself becomes a hotspot. The name of this hotspot is "particulate matter sensor _chipid_". The chip ID should be noted down on this occasion, as it is needed for the entry in the sensor database. Any Wi-Fi enabled device(tablet, phone, ...) can connect to this hotspot.
 
@@ -20,8 +20,8 @@ Please follow these steps on PCs / notebooks with Windows for configuration:
 * Open browser(this sometimes blocks if no internet connection works)
 * then restart the sensor by briefly removing and reinserting the power supply
 * wait about 1 minute(sometimes the sensor takes a little longer to start)
-* Connect the PC / notebook to the "Fine dust sensor-XXXXXX" hotspot, wait a short time until the connection is established
-* Then open in the browser http://192.168.4.1/ and configure the sensor, save configuration
+* Connect the PC / notebook to the "Fine dust `sensor-XXXXXX`" hotspot, wait a short time until the connection is established
+* Then open in the browser `http://192.168.4.1/` and configure the sensor, save configuration
 * After approx. 4-5 minutes the webserver of the sensor switches off, until then the configuration should be done
 
 #### On PC / Notebook(MacOS)
@@ -29,7 +29,7 @@ As with Windows, the sensor should be near the router for secure detection of th
 Perform the following steps:
 * Restart the sensor by briefly removing and reinserting the power supply
 * wait about 1 minute(sometimes the sensor takes a little longer to start)
-* Connect the PC / notebook to the "Fine dust sensor-XXXXXX" hotspot, wait a short time until the connection is established
+* Connect the PC / notebook to the "Fine dust `sensor-XXXXXX`" hotspot, wait a short time until the connection is established
 * After the connection is established, a window should open automatically with the configuration page of the sensor. There configure the sensor and save the configuration.
 * After approx. 4-5 minutes the webserver of the sensor switches off, until then the configuration should be done
   
