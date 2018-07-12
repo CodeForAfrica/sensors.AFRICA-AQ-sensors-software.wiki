@@ -1,24 +1,24 @@
 # Pages
 
-* [Wiki home](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki), [EN](EN-Home)
-* [Sources of supply items](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/reference sources items)
-* [Firmware import](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/ firmware-import)
-* [Component Assembly(Circuit)](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/Assembly-of-Components(Circuit))
-* [Assembling Components(Assembling Items)](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/Assembling Components(Assembling Items))
-* [Sensor configuration](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/configuration-of-sensors)
-* [Entry in the database](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/entry-in-our-database)
-* [Links(Graphics, Sensor Info)](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/Left-(Graphics, Sensor Info))
+* [Wiki home](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki)
+* [Sources of supply items](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/Components-supply)
+* [Import firmware ](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/Installing-firmware)
+* [Component Assembly(Circuit)](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/Assembly-of-Components-(circuit))
+* [Assembling Components(Assembling parts)](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/Assembly-of-parts)
+* [Sensor configuration](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/Sensor-configuration)
+* [Entry in the database](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/Registering-with-database)
+* [Links(Graphics, Sensor Info)](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/Links-(data-visualisation,-sensor-data))
 
 # Documentation
 * [APIs](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/APIs)
 * [Connection of additional sensors and hardware](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/connection-further-sensor-and-hardware)
-* [Send to Luftdaten.info(e.g., with Raspberry Pi)](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/Send-to-Air-data.info-(e.g., with-Raspberry-Pi))
-* [NodeMCU Pinouts v2, v3](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/Pinouts-NodeMCU-v2, -v3)
-* [Datasheets, Specifications](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/Data Sheet% C3% A4tter Specifications)
+* [Send Air Quality Data](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/Send-Air-Dat)
+* [NodeMCU Pinouts v2, v3](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/Pinouts-NodeMCU)
+* [Datasheets, Specifications](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/Datasheets)
 * [Studies](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/Studies)
-* [similar projects](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/% C3% similar projects)
-* [Humidity Correction](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/Humidity Correction)
+* [Similar projects](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/Similar-projects)
+* [Humidity Correction](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/HumidityCorrection)
   
 # Logs
   
-for more, see [[Protocols]]
+for more, see [logs](https://archive.sensors.africa/)
