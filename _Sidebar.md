@@ -1,6 +1,6 @@
 # Pages
 
-* [Wiki home](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki)
+* [sensors.AFRICA Introduction](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki)
 * [Sources of supply items](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/Components-supply)
 * [Import firmware ](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/Installing-firmware)
 * [Component Assembly(Circuit)](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/Assembly-of-Components-(circuit))

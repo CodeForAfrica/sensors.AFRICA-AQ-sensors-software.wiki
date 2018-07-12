@@ -1,4 +1,4 @@
-> Next page [Components supply](Components-supply)|
+> Next page [Components supply](Components-supply)
 
 <p align="center">
   <a href="https://sensors.africa/">
@@ -40,7 +40,7 @@
 * [Similar projects](Similar-projects)
 
 # Status
-https://github.com/opendata-stuttgart/meta/issues
+> :construction: _How do we track current sensors status?_
 
 # Components
 See [Assembly of parts](Assembly-of-parts). 
