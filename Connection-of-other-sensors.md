@@ -4,7 +4,7 @@ A description I2C bus is at Wikipedia: https://de.wikipedia.org/wiki/I%C2%B2C
 
 Connected devices must first be activated via the configuration page of the sensor!
 
-### general to the I2C
+### General to the I2C
 The I2C bus is a 4-wire bus for serial bidirectional communication. In addition to VCC (supply voltage) and GND (ground), two lines will be used for communication. The data is transmitted on the SDA line, the SCL power determines the clock rate and thus the speed of the transmission.
 All 4 lines are connected to all devices on the bus. Each device on the bus has its own address and can be addressed directly by the master (our nodeMCU).
 The fine dust sensor firmware supports multiple devices on one bus. All lines to the respective sensors are simply plugged together. So all GND, all SCA and all SCL are to be put together. When power is to be considered whether the hardware requires 3.3V or 5V! <br>
@@ -50,7 +50,7 @@ This sensor has no humidity measurement in contrast to the DHT22.
 The DS18B20 is usually shipped with bare cable ends. It may be necessary to perform soldering work.
 ***
 
-### serial: GPS NEO6M
+### Serial: GPS NEO6M
 For the mobile operation of a particulate matter sensor the connection of a GPS module is possible.
 The firmware supports the popular cheap GPS module NEO6M with a serial port.
 To do this, the following serial port is used at nodeMCU:
