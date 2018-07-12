@@ -1,5 +1,3 @@
-Language: [DE](/opendata-stuttgart/meta/wiki)
-
 | | Next page |
 |---|---|
 ||[Components supply](Components-supply)|
