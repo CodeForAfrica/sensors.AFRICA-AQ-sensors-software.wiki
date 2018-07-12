@@ -1,6 +1,6 @@
 |Previous page|Next page|
 |---|---|
-|[Installing firmware](EN-Installing-firmware)|[Assembly of parts](EN-Assembly-of-parts)|
+|[Installing firmware](Installing-firmware)|[Assembly of parts](Assembly-of-parts)|
 
 These instructions are for Version 3 of the NodeMCU (identification described in [previous article](EN-Installing-firmware)). In Version 1 and Version 2  you have to use _VIN_ and _GND_ next to the MicroUSB connection, instead of _VU_ and _G_. 
 

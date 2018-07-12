@@ -1,6 +1,6 @@
 |Previous page|Next page|
 |---|---|
-|[Components supply](EN-Components-supply)|[Assembly of components](EN-Assembly-of-components-(circuit))|
+|[Components supply](Components-supply)|[Assembly of components](Assembly-of-components-(circuit))|
 
 # Installing USB2Serial driver
 The operating system of the computer which will upload the sensor software or "firmware" to the NodeMCU - also called _to flash_ - will need a driver to communicate with it. The computer will interact with the USB2Serial chip on the NodeMCU. This will also depend on the version of the NodeMCU. Linux natively provides drivers already. 

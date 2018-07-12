@@ -1,6 +1,6 @@
 |Previous page|Next page|
 |---|---|
-|[Assembly of components (circuit)](EN-Assembly-of-components-(circuit))|[Sensor configuration](EN-Sensor-configuration)
+|[Assembly of components (circuit)](Assembly-of-components-(circuit))|[Sensor configuration](Sensor-configuration)
 
 These components should be at hand (example with DHT22): 
   
