@@ -1,5 +1,3 @@
-[DE](Zusammenbau-der-Komponenten-(Montage-Einzelteile))
-
 |Previous page|Next page|
 |---|---|
 |[Assembly of components (circuit)](EN-Assembly-of-components-(circuit))|[Sensor configuration](EN-Sensor-configuration)

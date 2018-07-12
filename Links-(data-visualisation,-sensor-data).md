@@ -1,4 +1,4 @@
-previous page: [entry in the database] (/ opendata-stuttgart / meta / wiki / entry-in-our-database)
+previous page: [entry in the database] (CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/entry-in-our-database)
   
 ### pages of the project
 Official project homepage: (http://luftdaten.info)

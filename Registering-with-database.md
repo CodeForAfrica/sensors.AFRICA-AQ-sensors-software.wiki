@@ -1,4 +1,4 @@
-previous page: [Sensor configuration] (/ opendata-stuttgart / meta / wiki / Configuration-of-sensors) - next page: [Links (Graphics, Sensor infos)] (/ opendata-stuttgart / meta / wiki / Left- (graphics, sensor-information))
+previous page: [Sensor configuration] (CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki / Configuration-of-sensors) - next page: [Links (Graphics, Sensor infos)] (CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki / Left- (graphics, sensor-information))
 
 ## entry in our database
 

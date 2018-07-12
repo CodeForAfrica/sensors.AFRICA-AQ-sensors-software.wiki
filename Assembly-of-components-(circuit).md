@@ -1,5 +1,3 @@
-Language: [DE](Zusammenbau-der-Komponenten-(Schaltung))
-
 |Previous page|Next page|
 |---|---|
 |[Installing firmware](EN-Installing-firmware)|[Assembly of parts](EN-Assembly-of-parts)|

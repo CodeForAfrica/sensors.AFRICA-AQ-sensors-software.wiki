@@ -1,5 +1,3 @@
-Language: [DE](Firmware-einspielen)
-
 |Previous page|Next page|
 |---|---|
 |[Components supply](EN-Components-supply)|[Assembly of components](EN-Assembly-of-components-(circuit))|

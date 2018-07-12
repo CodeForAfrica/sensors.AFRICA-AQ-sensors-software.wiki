@@ -1,5 +1,3 @@
-Language: [DE](Bezugsquellen-Einzelteile)
-
 | Previous page | Next page |
 |---|---|
 |[Home](EN-Home)|[Installing firmware](EN-Installing-firmware)|
