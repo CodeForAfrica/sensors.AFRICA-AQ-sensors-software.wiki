@@ -2,7 +2,7 @@
 
 * [sensors.AFRICA Introduction](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki)
 * [Sources of supply items](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/Components-supply)
-* [Import firmware ](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/Installing-firmware)
+* [Installing firmware ](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/Installing-firmware)
 * [Component Assembly(Circuit)](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/Assembly-of-Components-(circuit))
 * [Assembling Components(Assembling parts)](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/Assembly-of-parts)
 * [Sensor configuration](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/Sensor-configuration)
@@ -11,8 +11,8 @@
 
 # Documentation
 * [APIs](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/APIs)
-* [Connection of additional sensors and hardware](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/connection-further-sensor-and-hardware)
-* [Send Air Quality Data](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/Send-Air-Dat)
+* [Connection of additional sensors and hardware](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/Connection-of-other-sensors)
+* [Send Air Quality Data](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/Send-Air-Data)
 * [NodeMCU Pinouts v2, v3](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/Pinouts-NodeMCU)
 * [Datasheets, Specifications](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/Datasheets)
 * [Studies](/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki/Studies)
