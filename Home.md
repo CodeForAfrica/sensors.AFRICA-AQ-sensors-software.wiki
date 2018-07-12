@@ -1,9 +1,29 @@
-| | Next page |
-|---|---|
-||[Components supply](Components-supply)|
+> Next page [Components supply](Components-supply)|
 
-# Goal
-To provide a cheap and easy [particulate matter](https://en.wikipedia.org/wiki/Particulates) sensor build. To measure air quality as a truly grass roots citizen science project. https://luftdaten.info/en/home-en/
+<p align="center">
+  <a href="https://sensors.africa/">
+    <img src="https://lh3.googleusercontent.com/5b-kKDWEKClbEALXFngoEN_qO0kFbWp-lRAF6IfHObj_EnHJSdpW5Y2RsZWKD-tzf3XdUTkN6Pht4fTb6TbD=w1366-h644" alt="sensors.AFRICA logo" width=auto height=72>
+  </a>
+
+  <h3 align="center">sensors.AFRICA</h3>
+
+  <p align="center">
+    sensors.AFRICA is a citizen science-focused project by <a href="http://codeforafrica.org/"><strong>Code for Africa </strong></a>
+    that seeks to address data gaps by providing low cost sensors, which people can use to measure and monitor the quality of the air and water in their communities.
+    <br>
+    <a href="https://github.com/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki"><strong>Explore sensors.AFRICA docs »</strong></a>
+    <br>
+    <br>
+    <a href="https://sensors.africa/">Stay up to date</a>
+    ·
+    <a href="http://map.aq.sensors.africa">Air Quality Map</a>
+    ·
+    <a href="https://archive.sensors.africa">Air Quality Raw Data</a>
+  </p>
+</p>
+
+<br>
+
 
 # Table of contents
 * [Components supply](Components-supply)
