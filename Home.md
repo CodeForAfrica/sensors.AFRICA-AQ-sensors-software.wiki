@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://sensors.africa/">
-    <img src="https://lh3.googleusercontent.com/5b-kKDWEKClbEALXFngoEN_qO0kFbWp-lRAF6IfHObj_EnHJSdpW5Y2RsZWKD-tzf3XdUTkN6Pht4fTb6TbD=w1366-h644" alt="sensors.AFRICA logo" width=auto height=72>
+    <img src="/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/raw/master/static/logo-sm.jpg" alt="sensors.AFRICA logo" width=auto height=72>
   </a>
 
   <h3 align="center">sensors.AFRICA</h3>
