@@ -42,7 +42,8 @@ In order to upload the firmware you will need to supply information of the USB p
 Here we show how to compile the firmware yourself and upload it to the NodeMCU. 
 
 4. Start Arduino IDE (after previously installing platform packages and closing it). 
-5. Install the following libraries. Compare [Readme.md](https://github.com/opendata-stuttgart/sensors-software/blob/master/airrohr-firmware/Readme.md#ben%C3%B6tigte-software-in-klammern-getestete-version-und-die-art-der-lizenz) and note license: 
+5. Install the following libraries. Compare [Readme.md](https://github.com/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/blob/develop/airrohr-firmware/Readme.md) and note license: 
+* [Adafruit FONA](https://github.com/CodeForAfricaLabs/sensors.AFRICA-Adafruit_FONA) (1.3.3) (BSD)
 * [ArduinoJson](https://github.com/bblanchon/ArduinoJson) (5.13.1) (MIT)
 * [Adafruit Unified Sensor](https://github.com/adafruit/Adafruit_Sensor) (1.0.2) (Apache)
 * [Adafruit BMP085 library](https://github.com/adafruit/Adafruit-BMP085-Library) (1.0.0) (BSD)
@@ -62,11 +63,11 @@ Here we show how to compile the firmware yourself and upload it to the NodeMCU.
 8. Copy the [source code][] to your computer. Best and most convenient method is to clone the [repository][] or download the [repository as archive][] and unpack it. Alternatively all files from the [source code][] directory can be manually copied as well. If you _do_ choose the latter, the <kbd>RAW</kbd> button might help. 
 9. Open the sketch (`INO`) file in Arduino IDE. 
 10. Change the `ext_def.h` to meet your requirements (WLAN configuration, sensors, ...)  
-11. Now flash the NodeMCU with <kbd>Sketch</kbd> → <kbd>Upload</kbd> or the upload button (right arrow). <p align="center"><img src="https://github.com/opendata-stuttgart/sensors-software/raw/deployed-version-11-2015/BeginnersGuide/img/Uberspielen.jpg" alt="Bildschirmaufnahme der Arduino-IDE beim Flashen der Firmware" width=500 /></p>
+11. Now flash the NodeMCU with <kbd>Sketch</kbd> → <kbd>Upload</kbd> or the upload button (right arrow). <p align="center"><img src="https://github.com/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/blob/develop/BeginnersGuide/img/air.png" alt="Bildschirmaufnahme der Arduino-IDE beim Flashen der Firmware" width=500 /></p>
 
-[source code]: https://github.com/opendata-stuttgart/sensors-software/tree/master/airrohr-firmware
-[repository]: https://github.com/opendata-stuttgart/sensors-software/
-[repository as archive]: https://github.com/opendata-stuttgart/sensors-software/archive/master.zip
+[source code]: https://github.com/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/tree/develop/airrohr-firmware
+[repository]: https://github.com/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software
+[repository as archive]: https://github.com/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/releases
 
 ## VARIANT 2 Command line
 In this variant we will use the command line tool _esptool_, which came with the Arduino IDE installation. 
@@ -84,15 +85,15 @@ In this variant we will use the command line tool _esptool_, which came with the
 
 # Deleting the configuration
 
-For Linux, yet untested with MacOs, there's a script to delete the config [here](https://github.com/opendata-stuttgart/sensors-software/tree/master/utils/flash).
+For Linux, yet untested with MacOs, there's a script to delete the config [here](https://github.com/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/tree/develop/utils/flash).
 
 ## rm config VARIANT 1
 You can delete the config with Arduino IDE and the [ESP8266fs Plugin](https://github.com/esp8266/arduino-esp8266fs-plugin). After installing and executing the plugin, you'll have to confirm that you want to upload an _empty_ SPIFFS image. The upload process (3 MB) might take a while. Once finished, the NodeMCU can be restarted.  
   
 ## rm config VARIANT 2
-Download [this image file](https://github.com/opendata-stuttgart/sensors-software/raw/master/airrohr-firmware/ppd42ns-wificonfig-ppd-sds-dht.spiffs.bin) and use the esptool similar to [VARIANT 2](#variant-2-command-line), but with these modifications: 
+Download [this image file](https://github.com/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/blob/develop/airrohr-firmware/ppd42ns-wificonfig-ppd-sds-dht.spiffs.bin) and use the esptool similar to [VARIANT 2](#variant-2-command-line), but with these modifications: 
 * change `-ca 0x00000` to `-ca 0x100000` 
-* change path to just downloaded file. See above mentioned [script](https://github.com/opendata-stuttgart/sensors-software/tree/master/utils/flash).
+* change path to just downloaded file. See above mentioned [script](https://github.com/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/tree/develop/utils/flash).
 
 # Testing sensor activity
 In Arduino IDE activate <kbd>Tools</kbd> → <kbd>Serial Montior</kbd> to review debug information via USB. The output can be read at a baud rate of 9600. Errors such as WLAN login failures or unsuccessful upload of data can be monitored here. 

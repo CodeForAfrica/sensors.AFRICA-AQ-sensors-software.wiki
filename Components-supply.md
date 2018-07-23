@@ -12,6 +12,10 @@ Finding the hardwares components and tools to use is the tricky business, That's
 * **Lace Fabric Material (wig net)** For ventilation and bug proof, It's like a mosquito net, size: 1M
 * **Heat shrink sleeves** Another wires management item
 * **Cable Ties** For holding up the battery inside the water proof box 
+<details> 
+  <summary>See in detail the Dar AQ Kit components </summary>
+   Pictures goes here -> Work in progress
+</details>
 
 # Weather protection
 * **Bends**: It might be difficult to find the _[Marley Silent HT Rohr-Bogen (DN 75 87°)](https://www.google.com/search?q=Marley+Silent+HT+Rohr-Bogen+(DN+75+87%C2%B0)&tbm=isch)_ in your country. Try to find two affordable bends with similar specs. With the SDS011 being the widest component to be fitted, it might be useful to visit your hardware store with the [assembled parts](EN-Assembly-of-parts), because the diameters often do not take the narrow (inside) end into account. 
@@ -19,7 +23,6 @@ Finding the hardwares components and tools to use is the tricky business, That's
 * **Cable ties**: Small, thin cable ties should do. Make sure to supply yourself with ties that fit into the holes of SDS011 and ESP8266. If you going out to buy some, take the sensor with you.  
 * **Duct tape**: Duct or gaffer tape. 
 * **Insect protection**: To avoid any insects or animals building nests or damaging the sensor, net or mesh material that allows good air flow might help.
-* **Water proof box**: *Work in progress* 
 
 # Electronic components (links to AliExpress)
 

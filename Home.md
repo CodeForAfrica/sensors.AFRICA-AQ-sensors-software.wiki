@@ -26,7 +26,7 @@
 
 
 # Status
-> :construction: _How do we track current sensors status?_
+All live sensors can be found in our map dashboard [map.aq.sensors.africa](http://map.aq.sensors.africa/)
 
 # Components
 See [Assembly of parts](Assembly-of-parts). 
