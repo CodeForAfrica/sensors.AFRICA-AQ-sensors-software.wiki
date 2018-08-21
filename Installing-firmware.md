@@ -28,7 +28,7 @@ Restart the computer after installing the drivers. _Comment MacOS >10.9_: Unsign
 We will be describing _two_ variants of installing the sensor software. _VARIANT 1_ includes compilation of the source code, whereas with _VARIANT 2_ you use the esptool of the Arduino IDE to upload binaries. [VARIANT 2](#variant-2-command-line) is recommended as fast path or for beginners. For both variants you'll need the follow these instructions: 
 
 1. Download and install [Arduino IDE](https://www.arduino.cc/en/Main/Software).
-2. Install platform packages for ESP8266 with Boards Manager [following these instructions](https://github.com/esp8266/Arduino#installing-with-boards-manager).
+2. Install platform packages for ESP8266 (v2.3.0) with Boards Manager [following these instructions](https://github.com/esp8266/Arduino#installing-with-boards-manager).
 3. Close Arduino IDE.
 
 ## Identifying the USB port
