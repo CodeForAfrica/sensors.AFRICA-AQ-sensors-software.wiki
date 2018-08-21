@@ -23,3 +23,7 @@ Fit the two pipe bends together:
 ![Fit the piping](/opendata-stuttgart/meta/raw/master/images/zusammenbau/5_-_die_beiden_Rohre_zusammenstecken.jpg) 
 
 Cut the excess of the plastic tubing flush to the length of the pipe. 
+
+
+## Air quality kit with the solar panel
+![Components](/assembly/intro.jpeg)
