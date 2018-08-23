@@ -21,5 +21,6 @@
     error: espcomm_open failed
     error: espcomm_upload_mem failed
 </details>
+
 [Suggested Solution](https://askubuntu.com/questions/133235/how-do-i-allow-non-root-access-to-ttyusb0-on-12-04#133244)
 <br>[⬆ Back to top](#known-errors)
