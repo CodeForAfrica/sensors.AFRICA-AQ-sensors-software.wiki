@@ -27,6 +27,7 @@ Cut the excess of the plastic tubing flush to the length of the pipe.
 
 ## Air quality kit with the solar panel
 ![AQkit](/assembly/intro.jpeg)
+![Test](https://user-images.githubusercontent.com/6592749/43955131-8dda079e-9ca7-11e8-8db2-499bd04230a5.png)
 
 ### PG Connectors 
 ![Connectors](/assembly/connectors.gif)
