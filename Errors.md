@@ -1,3 +1,5 @@
+> Previous page: [Installing firmware](Installing-firmware) - Next page: [Assembly of components (circuit)](Assembly-of-components-(circuit))
+
 ### Known errors
 
 <details>

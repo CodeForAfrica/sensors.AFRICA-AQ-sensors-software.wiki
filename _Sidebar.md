@@ -3,6 +3,7 @@
 * [sensors.AFRICA Introduction](Home)
 * [Sources of supply items](Components-supply)
 * [Installing firmware](Installing-firmware)
+* [Known Errors](Errors)
 * [Component assembly(Circuit)](Assembly-of-Components-(circuit))
 * [Assembling parts](Assembly-of-parts)
 * [Sensor configuration](Sensor-configuration)
