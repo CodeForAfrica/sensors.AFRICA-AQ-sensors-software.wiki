@@ -1,26 +1,25 @@
 > Previous page: [Installing firmware](Installing-firmware) - Next page: [Assembly of components (circuit)](Assembly-of-components-(circuit))
 
-### Known errors
+## Known errors
 
+### Allow non-root access to /ttyUSB0
 <details>
     <summary>
-        WARNING: library LiquidCrystal_I2C-1.1.3 claims to run on (avr) architecture(s) and may be incompatible with your current board which runs on (esp8266) architecture(s).
+        error: espcomm_open failed
+        error: espcomm_upload_mem failed
     </summary>
 
     Arduino: 1.8.5 (Linux), Board: "NodeMCU 1.0 (ESP-12E Module), 80 MHz, 4M (1M SPIFFS), v2 Lower Memory, Disabled, None, Only Sketch, 115200"
 
     WARNING: library LiquidCrystal_I2C-1.1.3 claims to run on (avr) architecture(s) and may be incompatible with your current board which runs on (esp8266) architecture(s).
-    /home/cft/CfA/AQ.software/airrohr-firmware/airrohr-firmware.ino: In function 'void sendData(const String&, int, const char*, int, const char*, const char*, const String&)':
-    airrohr-firmware:1874: error: no matching function for call to 'Adafruit_FONA::HTTP_POST_start(char*, const __FlashStringHelper*, String&, uint8_t*, size_t, uint16_t*, uint16_t*)'
-        if (!fona.HTTP_POST_start((char *) gprs_url, F("application/json"), gprs_request_head, (uint8_t *) gprs_data, strlen(gprs_data), &statuscode, (uint16_t *)&length)) {
-                                                                                                                                                                        ^
-    /home/cft/CfA/AQ.software/airrohr-firmware/airrohr-firmware.ino:1874:166: note: candidate is:
-    In file included from /home/cft/CfA/AQ.software/airrohr-firmware/airrohr-firmware.ino:79:0:
-    /home/cft/Arduino/libraries/Adafruit_FONA-1.3.3/Adafruit_FONA.h:172:11: note: boolean Adafruit_FONA::HTTP_POST_start(char*, FONAFlashStringPtr, const uint8_t*, uint16_t, uint16_t*, uint16_t*)
-    boolean HTTP_POST_start(char *url, FONAFlashStringPtr contenttype, const uint8_t *postdata, uint16_t postdatalen,  uint16_t *status, uint16_t *datalen);
-            ^
-    /home/cft/Arduino/libraries/Adafruit_FONA-1.3.3/Adafruit_FONA.h:172:11: note:   candidate expects 6 arguments, 7 provided
-        exit status 1
-  
-</details>
+    Archiving built core (caching) in: /tmp/arduino_cache_52205/core/core_esp8266_esp8266_nodemcuv2_CpuFrequency_80,FlashSize_4M1M,LwIPVariant_v2mss536,Debug_Disabled,DebugLevel_None____,FlashErase_none,UploadSpeed_115200_49a63275dcb6d85bab0a217d1fca3b9a.a
+    Sketch uses 497604 bytes (47%) of program storage space. Maximum is 1044464 bytes.
+    Global variables use 41480 bytes (50%) of dynamic memory, leaving 40440 bytes for local variables. Maximum is 81920 bytes.
+    An error occurred while uploading the sketch
+    error: cannot access /dev/ttyUSB0
 
+    error: espcomm_open failed
+    error: espcomm_upload_mem failed
+</details>
+[Suggested Solution](https://askubuntu.com/questions/133235/how-do-i-allow-non-root-access-to-ttyusb0-on-12-04#133244)
+<br>[⬆ Back to top](#known-errors)
