@@ -32,8 +32,7 @@ Cut the excess of the plastic tubing flush to the length of the pipe.
 ![connectors](https://user-images.githubusercontent.com/6592749/44524123-010ab280-a6e5-11e8-8f16-95f24491b3d4.gif)
 
 ### Water proof box
-![box](/assembly/waterbox.gif)
-
+![waterbox](https://user-images.githubusercontent.com/6592749/44524301-a45bc780-a6e5-11e8-9630-24a0fb2a3391.gif)
 
 ### Antenna
 ![antenna](https://user-images.githubusercontent.com/6592749/44524004-a5402980-a6e4-11e8-953f-1c57fdb1ff45.gif)
