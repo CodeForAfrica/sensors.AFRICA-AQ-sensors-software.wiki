@@ -26,21 +26,20 @@ Cut the excess of the plastic tubing flush to the length of the pipe.
 
 
 ## Air quality kit with the solar panel
-![AQkit](/assembly/intro.jpeg)
-![Test](https://user-images.githubusercontent.com/6592749/43955131-8dda079e-9ca7-11e8-8db2-499bd04230a5.png)
+![intro](https://user-images.githubusercontent.com/6592749/44524191-2b5c7000-a6e5-11e8-94d9-2c9577bedbe0.jpeg)
 
 ### PG Connectors 
-![Connectors](/assembly/connectors.gif)
+![connectors](https://user-images.githubusercontent.com/6592749/44524123-010ab280-a6e5-11e8-8f16-95f24491b3d4.gif)
 
 ### Water proof box
 ![box](/assembly/waterbox.gif)
 
 
 ### Antenna
-![Antenna](/assembly/antenna.gif)
+![antenna](https://user-images.githubusercontent.com/6592749/44524004-a5402980-a6e4-11e8-953f-1c57fdb1ff45.gif)
 
 ### DTH22
-![DHT22](/assembly/dht22.gif)
+![dht22](https://user-images.githubusercontent.com/6592749/44524133-07009380-a6e5-11e8-918e-be66ef971b0a.gif)
 
 ### SDS011
 ![SDS011](/assembly/sds011.gif)
