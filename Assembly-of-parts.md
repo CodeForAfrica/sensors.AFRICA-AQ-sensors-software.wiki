@@ -42,5 +42,5 @@ Cut the excess of the plastic tubing flush to the length of the pipe.
 ![dht22](https://user-images.githubusercontent.com/6592749/44524133-07009380-a6e5-11e8-918e-be66ef971b0a.gif)
 
 ### SDS011
-![SDS011](/assembly/sds011.gif)
+![sds011](https://user-images.githubusercontent.com/6592749/44524241-61015900-a6e5-11e8-9785-ebb55fd24685.gif)
 
