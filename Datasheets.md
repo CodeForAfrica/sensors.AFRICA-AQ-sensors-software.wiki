@@ -1,11 +1,18 @@
 > Previous page: [Pinout NodeMCU v2, v3](Pinouts-NodeMCU) - Next page: [Studies](Studies) 
 
-[AM2302](https://github.com/opendata-stuttgart/meta/blob/master/files/AM2302.pdf) (entspricht DHT22) 
-[DHT22](https://github.com/opendata-stuttgart/meta/blob/master/files/DHT22.pdf) 
-[PPD42NS](https://github.com/opendata-stuttgart/meta/blob/master/files/PPD42NS.pdf)
-The spec sheet curve parameters seems to stem from http://www.howmuchsnow.com/arduino/airquality/grovedust/ ("I digitized the Spec. Sheet Characteristic Chart and fit a cubic polynomial to it. I got the following equation: `y = 1.1x^3 - 3.8x^2 + 520x + 0.62`") 
-In [Field calibrations of a low-cost aerosol sensor (Holstius)]http://www.atmos-meas-tech-discuss.net/7/605/2014/amtd-7-605-2014.pdf) Fig. 4 shows a comparison of lowpulseoccupancy (only range 0-4%) with PM2.5 of a reference measurement, which is more like `P2=5+(330*lowpulseoccupancyP2)` with P2 unit `[µg*m^-3]` 
-[SDS011](https://github.com/opendata-stuttgart/meta/blob/master/files/SDS011-V1.3.pdf) 
+## Information about the sensors and hardware used for the air quality sensors
 
-## More information about the sensors
-[Analyse Aufbau PPD42](https://github.com/opendata-stuttgart/meta/blob/master/files/ShinyeiPPD42NS_Deconstruction_TracyAllen.pdf)
+- [DHT22](https://drive.google.com/file/d/1RbXK_cWC5aSqe24ykhrG8bMW3Pwymgw7/view?usp=sharing) 
+
+- [SDS011](https://drive.google.com/file/d/1oCGH7410Lr8ry_mwWLyujQwtdhQvmOVX/view?usp=sharing)
+
+- [NODE MCU DEVKIT](https://drive.google.com/file/d/1X9l6-g-_zsvfEmcGOIJ88LPQuSncVfkR/view?usp=sharing)
+
+- [SIM800 Manual_V1.01](https://drive.google.com/file/d/1hKfh24GtJ8gE13vGeGyBPky1VZshnxOm/view?usp=sharing)
+
+- [SIM800_Hardware Design_V1.08](https://drive.google.com/file/d/12QBPKV_jR3uD4Ob0YE6AXnNYi-Fd-hgo/view?usp=sharing)
+
+- [LM2596](https://drive.google.com/file/d/1IkR2nyf5s_rUIenDFnNNFfNEI6a9pC-i/view?usp=sharing)
+
+- [SOLAR CHARGE CONTROLLER](https://drive.google.com/file/d/1vfMuU5avFzXkxSq68ez-6o9mtb_BRtEv/view?usp=sharing)
+
