@@ -6,9 +6,9 @@
 [Flowchart of configuration](#flowchart-of-configuration)
 
 ### By WifiConfig
-  
-[PC / Notebook(Windows)](#on-pc - notebook-windows)
-[PC / Notebook(MacOS)](#on-pc - notebook-macos)
+
+[PC/Notebook(Windows)](#on-pc-notebook-windows)
+[PC/Notebook(MacOS)](#on-pc-notebook-macos)
 [Cell Phone(Android)](#with-the-mobile-android)
 
 If the particulate matter sensor can not connect to the preconfigured WLAN, the sensor itself becomes a hotspot. The name of this hotspot is "particulate matter sensor _chipid_". The chip ID should be noted down on this occasion, as it is needed for the entry in the sensor database. Any Wi-Fi enabled device(tablet, phone, ...) can connect to this hotspot.
