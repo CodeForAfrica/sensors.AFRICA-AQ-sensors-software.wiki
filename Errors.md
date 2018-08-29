@@ -5,8 +5,9 @@
 ### Allow non-root access to /ttyUSB0
 <details>
     <summary>
-        error: espcomm_open failed
+        ```error: espcomm_open failed
         error: espcomm_upload_mem failed
+        ```
     </summary>
 
     Arduino: 1.8.5 (Linux), Board: "NodeMCU 1.0 (ESP-12E Module), 80 MHz, 4M (1M SPIFFS), v2 Lower Memory, Disabled, None, Only Sketch, 115200"
@@ -23,4 +24,21 @@
 </details>
 
 [Suggested Solution](https://askubuntu.com/questions/133235/how-do-i-allow-non-root-access-to-ttyusb0-on-12-04#133244)
+<br>[⬆ Back to top](#known-errors)
+
+
+<details>
+    <summary>
+        `Exception (28):`
+    </summary>
+
+    Exception (28):
+
+    epc1=0x4022749a epc2=0x00000000 epc3=0x00000000 excvaddr=0x00000000 depc=0x00000000
+    ctx: cont  
+    sp: 3fff34c0 end: 3fff3810 offset: 01a0
+
+</details>
+
+[Suggested Solution](https://github.com/esp8266/Arduino/issues/1275)
 <br>[⬆ Back to top](#known-errors)
