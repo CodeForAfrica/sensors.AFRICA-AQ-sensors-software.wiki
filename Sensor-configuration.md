@@ -87,7 +87,7 @@ If the configuration needs to be reset, perform the following steps:
 I. Installation [ESP8266 filesystem uploader](https://github.com/esp8266/arduino-esp8266fs-plugin)
 
 * Download the [Plugin](https://github.com/esp8266/arduino-esp8266fs-plugin/releases/tag/0.2.0)
-* Extract to `<home_dir> / Arduino / tools / ESP8266FS / tool / esp8266fs.jar`, the directories under` Arduino / `may need to be created.
+* Extract to `<home_dir>/Arduino/tools/ESP8266FS/tool/esp8266fs.jar`, the directories under`Arduino/`may need to be created.
 * Reboot Arduino IDE
 * Under the menu item "Tools" there should now be an entry "ESP8266 Sketch Data upload"
 
