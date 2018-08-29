@@ -1,9 +1,9 @@
 > Previous page: [Assembly of parts](Assembly-of-parts) - Next page: [Entry in the database](Entry-to-our-database)
 
-[For those who have a pre-programmed sensor](#per-wifi-config)
-[For those who are flashing their NodeMCU themselves](#in-software-sourcecode)
-[Clear the configuration](#clear-the-configuration)
-[Flowchart of configuration](#flowchart-of-configuration)
+* [For those who have a pre-programmed sensor](#per-wifi-config)
+* [For those who are flashing their NodeMCU themselves](#in-software-sourcecode)
+* [Clear the configuration](#clear-the-configuration)
+* [Flowchart of configuration](#flowchart-of-configuration)
 
 ### By WifiConfig
 
