@@ -7,7 +7,7 @@
 
 ### By WifiConfig
 
-[PC/Notebook(Windows)](#on-pc-notebook-windows) |
+> [PC/Notebook(Windows)](#on-pc-notebook-windows) |
 [PC/Notebook(MacOS)](#on-pc-notebook-macos) | 
 [Cell Phone(Android)](#with-the-mobile-android)
 
