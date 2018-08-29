@@ -100,4 +100,4 @@ A script for Linux is available in the software repository under [utils / flash]
 
 ### Flowchart of the configuration
   
-![Configuration flowchart](https://raw.githubusercontent.com/opendata-stuttgart/meta/master/images/wificonfig/wificonfig_schema.png)
+![Configuration flowchart](/assets/flowchart.png)
