@@ -100,4 +100,4 @@ A script for Linux is available in the software repository under [utils / flash]
 
 ### Flowchart of the configuration
   
-![Configuration flowchart](/assets/flowchart.png)
+![flowchart](https://user-images.githubusercontent.com/6592749/44805875-0af15180-abce-11e8-9fc3-837f2d0d6de0.png)
