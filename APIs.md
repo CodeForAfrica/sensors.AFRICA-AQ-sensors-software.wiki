@@ -1,7 +1,7 @@
 > Next page: [Pinouts NodeMCU v2, v3](Pinouts-NodeMCU)
 
 ### API Air Data.info (aka dusti.api)
-The API accepts the sensor data and serves as the basis for the graphical display on [map.aq.sensors.africa](https://map.aq.sensors.africa). In addition, the data of the "public" sensors are exported once a day (around 8:00 am) as CSV and made available at [archive.sensors.africa/](https://archive.sensors.africa/).
+The API accepts the sensor data and serves as the basis for the graphical display on [map.aq.sensors.africa](https://map.aq.sensors.africa). In addition, the data of the "public" sensors are exported once a day (around 8:00 am) as CSV and made available at [archive.sensors.africa](https://archive.sensors.africa/).
 
 ### API Madavi.de
 The API also accepts the sensor data and stores it in a CSV file (one file per sensor per day). Furthermore, the data is stored in a RoundRobin database and graphically processed via RRDTools. The file archive can be found at https://www.madavi.de/sensor/csvfiles.php, the graphical representation at https://www.madavi.de/sensor/graph.php.
