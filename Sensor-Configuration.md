@@ -31,26 +31,25 @@ Perform the following steps:
 * wait about 1 minute(sometimes the sensor takes a little longer to start)
 * Connect the PC / notebook to the "Fine dust `sensor-XXXXXX`" hotspot, wait a short time until the connection is established
 * After the connection is established, a window should open automatically with the configuration page of the sensor. There configure the sensor and save the configuration.
-* After approx. 4-5 minutes the webserver of the sensor switches off, until then the configuration should be done
+* After approx. 4-5 minutes the web-server of the sensor switches off, until then the configuration should be done
   
 #### By mobile phone(Android)
-  
-Here too, the following applies: Switch on or restart sensor and wait approx. 1 minute for the sensor to be completely started.
-  
-Under Android, this looks like like this:
+
+Here too, the following applies: Switch on or restart sensor and wait approx. 1 minute for the sensor to be completely started. Under Android, this looks like like this:
 About the status bar:
 ![Android WLAN via Taskbar](https://raw.githubusercontent.com/opendata-stuttgart/meta/master/images/wificonfig/WLAN%20Select%201.png)
-  
-About Settings -> WLAN
-![Android via Settings-> Wi-Fi](https://raw.githubusercontent.com/opendata-stuttgart/meta/master/images/wificonfig/WLAN%20Select%202.png)
-  
-NOTE: The following steps should be taken soon after connecting to the sensor. After approx. 5 minutes, the access point for the configuration page switches off to prevent unauthorized access.
+
+`WIP: About Settings -> WLAN [Android via Settings-> Wi-Fi]`
+
+**NOTE:** The following steps should be taken soon after connecting to the sensor. After approx. 5 minutes, the access point for the configuration page switches off to prevent unauthorized access.
 If the connection is disconnected immediately, you may have to deactivate the Smart Mesh Switch option under Connections-WLAN-Advanced.
   
 After connecting to the WLAN, the configuration page can be opened in the browser via the address http://192.168.4.1/. The following page should be displayed on which also the chip ID appears again(note at the latest for the entry in the database):
+
 ![Home WifiConfig](https://raw.githubusercontent.com/opendata-stuttgart/meta/master/images/wificonfig/Startbild%20WLAN%20Config.png)
 
-After clicking on "Config Wifi" it may take a moment(searching for available networks) and the following page opens:
+After clicking on "Config WiFi" it may take a moment(searching for available networks) and the following page opens:
+
 ![Sensor Configuration](https://raw.githubusercontent.com/opendata-stuttgart/meta/master/images/wificonfig/Konfiguration%20Sensor.png)
 
 There, the access data for the WLAN can be entered. The remaining fields configure the built-in sensors and should not have to be filled out. Empty fields keep the preconfigured default values. After saving the configuration, the sensor then connects to the registered WLAN.
@@ -71,7 +70,7 @@ There, the access data for the WLAN can be entered. The remaining fields configu
 
 
 ### In software source code
-  
+
 In the file ext_def.h the parameters for the WLAN access and the used sensors can be configured.
 The parameter names should actually be self-explanatory.
 Default is:
@@ -81,9 +80,9 @@ Default is:
 
 
 ### Delete the configuration
-  
+
 If the configuration needs to be reset, perform the following steps:
-  
+
 I. Installation [ESP8266 filesystem uploader](https://github.com/esp8266/arduino-esp8266fs-plugin)
 
 * Download the [Plugin](https://github.com/esp8266/arduino-esp8266fs-plugin/releases/tag/0.2.0)
