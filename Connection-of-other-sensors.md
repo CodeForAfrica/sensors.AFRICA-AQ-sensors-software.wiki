@@ -1,6 +1,6 @@
 The fine dust sensor firmware supports a whole range of other hardware in addition to the SDS011 and the DHT22.
 Transducers (sensors) and displays can be connected via the I2C bus. <br>
-A description I2C bus is at Wikipedia: https://de.wikipedia.org/wiki/I%C2%B2C
+A description I2C bus is at Wikipedia: [https://en.wikipedia.org/wiki/I%C2%B2C](https://en.wikipedia.org/wiki/I%C2%B2C)
 
 Connected devices must first be activated via the configuration page of the sensor!
 
