@@ -42,9 +42,7 @@ About the status bar:
 `WIP: About Settings -> WLAN [Android via Settings-> Wi-Fi]`
 
 **NOTE:** The following steps should be taken soon after connecting to the sensor. After approx. 5 minutes, the access point for the configuration page switches off to prevent unauthorized access.
-If the connection is disconnected immediately, you may have to deactivate the Smart Mesh Switch option under Connections-WLAN-Advanced.
-  
-After connecting to the WLAN, the configuration page can be opened in the browser via the address http://192.168.4.1/. The following page should be displayed on which also the chip ID appears again(note at the latest for the entry in the database):
+If the connection is disconnected immediately, you may have to deactivate the Smart Mesh Switch option under Connections-WLAN-Advanced. After connecting to the WLAN, the configuration page can be opened in the browser via the address http://192.168.4.1/. The following page should be displayed on which also the chip ID appears again(note at the latest for the entry in the database):
 
 ![Home WifiConfig](https://raw.githubusercontent.com/opendata-stuttgart/meta/master/images/wificonfig/Startbild%20WLAN%20Config.png)
 
@@ -67,7 +65,6 @@ There, the access data for the WLAN can be entered. The remaining fields configu
     3 "Debug output(0-5)?" <br>
     0 "Send to own API(0/1)?" <br>
 ```
-
 
 ### In software source code
 
