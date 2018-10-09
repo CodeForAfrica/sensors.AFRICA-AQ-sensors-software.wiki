@@ -59,14 +59,14 @@ BMP180: value_types: temperature, pressure; X-Pin: 3
 BME280: value_types: temperature, humidity, pressure; X-pin: 11
 PMS1003 - PMS 7003: value_types: P1 (PM10), P2 (PM2.5); X-Pin: 1
   
-The address of the API endpoint to deliver the data is https://api.luftdaten.info/v1/push-sensor-data/ (or https://api-rrd.madavi.de/data.php for Madavi. de).
+The address of the API endpoint to deliver the data is http://api.airquality.codeforafrica.org/v1/push-sensor-data/ (or https://api-rrd.madavi.de/data.php for Madavi. de).
   
 ### Accessing the API data:
 
 We have some 'API' endpoints to access the sensor data. The data is saved once a minute due to performance reasons:
-http://api.luftdaten.info/static/v1/data.json - all measurements of the last 5 minutes for all sensors
-http://api.luftdaten.info/v1/sensor/{apiID}/ - all measurements of the last 5 minutes for one sensor
-http://api.luftdaten.info/v1/filter/{query} - 5 minutes filtered by query
+http://api.airquality.codeforafrica.org/v1/data.json - all measurements of the last 5 minutes for all sensors
+http://api.airquality.codeforafrica.org/v1/sensor/{apiID}/ - all measurements of the last 5 minutes for one sensor
+http://api.airquality.codeforafrica.org/v1/filter/{query} - 5 minutes filtered by query
 * type = {sensor type}: comma separated list of sensor types, i.e. 'SDS011, BME280'
 * area = {lat, lon, distance}: all sensors within a max. radius
 * box = {lat1, lon1, lat2, lon2}: all sensors in a 'box' with the given coordinates
