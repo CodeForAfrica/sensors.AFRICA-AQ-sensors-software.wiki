@@ -32,44 +32,49 @@ The presettings must be adjusted accordingly for your own application. (Server, 
 More information about InfluxDB <br>
 https://www.influxdata.com/
   
-## more detailed description
-### API Luftdaten.info
+## more detailed description 
+### API Luftdaten.info 
 For the NodeMCU, the chipID is used as the ID. For other systems, X-Sensor is composed of a name for the system (e.g., raspi for Raspberry) and a unique ID (Raspberry: Serial in / proc / cpuinfo).
-  
-Example POST for SDS011:
-** Header **
-Content-Type: application / json
-X-Pin: 1
-X-sensor: esp8266-12345678
-  
-** Data **
-{"software_version": "your_version", "sensordatavalues": [{"value_type": "P1", "value": "66.04"}, {"value_type": "P2", "value": "53.32"}] }
-  
-Example POST for DHT22:
-** Header **
-Content-Type: application / json
-X-Pin: 7
-X-sensor: esp8266-12345678
-  
-** Data **
-{"software_version": "your_version", "sensordatavalues": [{"value_type": "temperature", "value": "22.30"}, {"value_type": "humidity", "value": "34.70"}] }
-  
-Other sensors:
-BMP180: value_types: temperature, pressure; X-Pin: 3
-BME280: value_types: temperature, humidity, pressure; X-pin: 11
-PMS1003 - PMS 7003: value_types: P1 (PM10), P2 (PM2.5); X-Pin: 1
-  
-The address of the API endpoint to deliver the data is http://api.airquality.codeforafrica.org/v1/push-sensor-data/ (or https://api-rrd.madavi.de/data.php for Madavi. de).
-  
-### Accessing the API data:
+  
+Example POST for SDS011:  
+**Header**  
+Content-Type: application / json  
+X-Pin: 1  
+X-sensor: esp8266-12345678  
 
-We have some 'API' endpoints to access the sensor data. The data is saved once a minute due to performance reasons:
-http://api.airquality.codeforafrica.org/v1/data.json - all measurements of the last 5 minutes for all sensors
-http://api.airquality.codeforafrica.org/v1/sensor/{apiID}/ - all measurements of the last 5 minutes for one sensor
-http://api.airquality.codeforafrica.org/v1/filter/{query} - 5 minutes filtered by query
+**Data**  
+{"software_version": "your_version", "sensordatavalues": [{"value_type": "P1", "value": "66.04"}, {"value_type": "P2", "value": "53.32"}] }  
+
+Example POST for DHT22:  
+**Header**  
+Content-Type: application / json    
+X-Pin: 7  
+X-sensor: esp8266-12345678  
+
+**Data**  
+{"software_version": "your_version", "sensordatavalues": [{"value_type": "temperature", "value": "22.30"}, {"value_type": "humidity", "value": "34.70"}] }   
+
+Other sensors:  
+BMP180: value_types: temperature, pressure; X-Pin: 3  
+BME280: value_types: temperature, humidity, pressure; X-pin: 11  
+PMS1003 - PMS 7003: value_types: P1 (PM10), P2 (PM2.5); X-Pin: 1  
+
+The address of the API endpoint to deliver the data is http://api.airquality.codeforafrica.org/v1/push-sensor-data/ 
+  
+### Accessing the API data:  
+
+We have some 'API' endpoints to access the sensor data. The data is saved once a minute due to performance reasons:  
+http://api.airquality.codeforafrica.org/v1/now/ - all measurements of the last 5 minutes for all publicly accessible sensors  
+http://api.airquality.codeforafrica.org/v1/data/ - all measurements for all publicly accessible sensors in our database    
+http://api.airquality.codeforafrica.org/v1/sensor/{apiID}/ - all measurements of the last 5 minutes for one sensor  
+http://api.airquality.codeforafrica.org/v1/filter/{query} - 5 minutes filtered by query  
 * type = {sensor type}: comma separated list of sensor types, i.e. 'SDS011, BME280'
 * area = {lat, lon, distance}: all sensors within a max. radius
 * box = {lat1, lon1, lat2, lon2}: all sensors in a 'box' with the given coordinates
-* country = {country code}: i.e. 'BE, DE, NL, ...'
-  
-http://api.luftdaten.info/static/v2/data.json - average of all measurements per sensor of the last 5 minutes fo
+* country = {country code}: i.e. 'KE, TZ, NG, ZA, ...'  
+
+http://api.airquality.codeforafrica.org/static/v2/data.json - average of all measurements per sensor of the last 5 minutes for all sensors  
+http://api.airquality.codeforafrica.org/static/v2/data.1h.json - average of all measurements per sensor of the last hour  
+http://api.airquality.codeforafrica.org/static/v2/data.24h.json - average of all measurements per sensor of the 24 hours  
+http://api.airquality.codeforafrica.org/static/v2/data.dust.min.json - same as data.json but dust sensors only  
+http://api.airquality.codeforafrica.org/static/v2/data.temp.min.json - same as data.json but temp./humidity/air pressure sensors only  
