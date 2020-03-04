@@ -4,7 +4,7 @@
   </a>
 
   <p align="center">
-    <a href="https://sensors.africa/" target="_blank">sensors.AFRICA</a> is a citizen science-focused initiative by <a href="http://codeforafrica.org/"><strong>Code for Africa </strong></a>
+    <a href="https://sensors.africa/" target="blank">sensors.AFRICA</a> is a citizen science-focused initiative by <a href="http://codeforafrica.org/"><strong>Code for Africa </strong></a>
     that seeks to address data gaps by providing low cost sensors, which people can use to measure and monitor the quality of the air, water, sound and radiation in their communities. 
     <br>
     <br>
