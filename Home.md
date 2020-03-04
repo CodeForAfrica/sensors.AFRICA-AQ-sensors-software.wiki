@@ -17,7 +17,7 @@
 <br>
 
 
-# Status
+# Project resources
 All live sensors can be found in our [map dashboard](https://v2.map.aq.sensors.africa/)
 
 Historical data can be found in our [S3 bucket](https://archive.sensors.africa)
