@@ -33,7 +33,7 @@ The pins are listed from _left_ to _right_. The grid is front-facing.
 |3|unused|
 |4|GND|
 
-## Other sensors and hardware
+## Other sensors and hardware (optional)
 ## Connection of the LM2596 DC step down voltage regulator
 (Only if your power source provides ~ 2A and V > 4.4)
 
