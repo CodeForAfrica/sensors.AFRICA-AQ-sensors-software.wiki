@@ -1,24 +1,16 @@
-> Next page [Components supply](Components-supply)
-
 <p align="center">
   <a href="https://sensors.africa/">
     <img src="/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/raw/master/static/logo-sm.jpg" alt="sensors.AFRICA logo" width=auto height=72>
   </a>
 
-  <h3 align="center">sensors.AFRICA</h3>
-
   <p align="center">
-    sensors.AFRICA is a citizen science-focused project by <a href="http://codeforafrica.org/"><strong>Code for Africa </strong></a>
-    that seeks to address data gaps by providing low cost sensors, which people can use to measure and monitor the quality of the air and water in their communities.
-    <br>
-    <a href="https://github.com/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/wiki"><strong>Explore sensors.AFRICA docs »</strong></a>
+    <a href="https://sensors.africa/">sensors.AFRICA</a> is a citizen science-focused initiative by <a href="http://codeforafrica.org/"><strong>Code for Africa </strong></a>
+    that seeks to address data gaps by providing low cost sensors, which people can use to measure and monitor the quality of the air, water, sound and radiation in their communities. 
     <br>
     <br>
-    <a href="https://sensors.africa/">Stay up to date</a>
+    <a href="https://sensors.africa/">Visit our website</a>
     ·
-    <a href="http://map.aq.sensors.africa">Air Quality Map</a>
-    ·
-    <a href="https://archive.sensors.africa">Air Quality Raw Data</a>
+    <a href="http://bit.ly/3ctYfWf">Get your city onboard</a>
   </p>
 </p>
 
@@ -26,7 +18,11 @@
 
 
 # Status
-All live sensors can be found in our map dashboard [map.aq.sensors.africa](http://map.aq.sensors.africa/)
+All live sensors can be found in our [map dashboard](https://v2.map.aq.sensors.africa/)
+
+Historical data can be found in our [S3 bucket](https://archive.sensors.africa)
+
+> Next page [Components supply](Components-supply)
 
 # Components
 See [Assembly of parts](Assembly-of-parts). 
