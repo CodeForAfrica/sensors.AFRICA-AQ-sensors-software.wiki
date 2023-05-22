@@ -3,24 +3,26 @@
 
 # Electronic components (links to AliExpress)
 
-_Before ordering with AliExpress, please inform yourself of how customs are handled in your country. Or even better to consult with someone who regularly buys electronics from overseas, specifically China. And lastly you could revert to local electronics distributors._
+_Before ordering from AliExpress, please inform yourself of how customs are handled in your country. It is even better to consult with someone who regularly buys electronics from overseas, specifically, from China. Alternatively, you could revert to local electronics distributors._
 
-* [**NodeMCU** (ESP8266, CPU/WLAN)](http://aliexpress.com/wholesale?SortType=price_asc&SearchText=nodemcu+v3+esp8266+ch340&CatId=400103) US $2.50 (June 2018)
+* [**NodeMCU** (ESP8266, CPU/WLAN)](http://aliexpress.com/wholesale?SortType=price_asc&SearchText=nodemcu+v3+esp8266+ch340&CatId=400103) US $1.00 (May 2023)
 
-* [**SDS011** (particulate matter sensor)](http://aliexpress.com/wholesale?SortType=price_asc&SearchText=sds011&CatId=523) US $17.00 (June 2018)
+* [**PMS5003** (particulate matter sensor)](https://www.aliexpress.com/w/wholesale-pms5003-plantower.html?catId=0&initiative_id=AS_20230521234548&SearchText=pms5003+plantower&spm=a2g0o.productlist.1000002.0) US $14.00 (May 2023)
 
-* [**DHT22**/AM2302 (temparature and humidity, optional)](http://aliexpress.com/wholesale?SortType=price_asc&SearchText=dht22&CatId=523) US $2.60 (June 2018)
+* [**SIM 800H/L** (GSM module)](https://www.aliexpress.com/w/wholesale-sim800h-gsm-module.html?catId=0&initiative_id=SB_20230522004541&SearchText=sim800h+gsm+module&spm=a2g0o.productlist.1000002.0) US $6.00 (May 2023)
 
-* [**Dupont cable** (female-female, approx. 20cm)](https://aliexpress.com/item/Free-Shipping-80pcs-dupont-cable-jumper-wire-dupont-line-female-to-female-dupont-line-20cm-1P/701588771.html) US $0.90 (June 2018)
+* [**DHT22**/AM2302 (temperature and humidity, optional)](http://aliexpress.com/wholesale?SortType=price_asc&SearchText=dht22&CatId=523) US $1.50 (May 2023)
+
+* [**10 Watt Solar Charger Kit** (alternative power source)](https://voltaicsystems.com/10-watt-solar-charger-kit/) US $129.00 (May 2023)
 
 * [**USB Cable** (flat, 2m, Micro-USB)](http://aliexpress.com/wholesale?catId=0&initiative_id=SB_20160828005508&SearchText=micro+usb+cable+flat)
 
-* **USB Power Supply** (5V, 1A minimum). Please don't go for the cheapest, because inferior electrical components could cause interferences on your circuit. Sometime products on AliExpress don't have CE certification and it's better to source one locally.
+* **USB Power Supply** (5V, 1A minimum). Please don't go for the cheapest, because inferior electrical components could cause interferences on your circuit. Sometimes, products on AliExpress don't have CE certification and it's better to source one locally.
 
 
 # Weather protection
-* **Bends**: It might be difficult to find the _[Marley Silent HT Rohr-Bogen (DN 75 87°)](https://www.google.com/search?q=Marley+Silent+HT+Rohr-Bogen+(DN+75+87%C2%B0)&tbm=isch)_ in your country. Try to find two affordable bends with similar specs. With the SDS011 being the widest component to be fitted, it might be useful to visit your hardware store with the [assembled parts](EN-Assembly-of-parts), because the diameters often do not take the narrow (inside) end into account. 
-* **PVC tubing**: 6mm tubing should be found easily in your hardware store. Often in pump supplies. It is _not_ recommended to use _clear_ tubing because its transparency will accelerate the build-up of a bio-film over time. But clear tubing is often the only colour available, which is why it is included in many builds. 
-* **Cable ties**: Small, thin cable ties should do. Make sure to supply yourself with ties that fit into the holes of SDS011 and ESP8266. If you going out to buy some, take the sensor with you.  
-* **Duct tape**: Duct or gaffer tape. 
-* **Insect protection**: To avoid any insects or animals building nests or damaging the sensor, net or mesh material that allows good air flow might help. 
+* **Enclosure**: You can find generic ones in most local hardware stores or design custom ones and have them 3-D printed( manufactured).
+![sensors_enclosure](https://github.com/CodeForAfrica/sensors.AFRICA-AQ-sensors-software/assets/28044355/47ab051c-1b69-4ccd-9412-afcc261e077b)
+
+* **Cable ties**: 0.8/ 1 m in length cable ties should be long enough to secure the sensor kit in most cases. ( You can adjust the length according to the dimensions of your enclosure)
+* **Insect protection**: To avoid any insects or animals building nests or damaging the sensor, adding a net or mesh material to any air vents might help. 
