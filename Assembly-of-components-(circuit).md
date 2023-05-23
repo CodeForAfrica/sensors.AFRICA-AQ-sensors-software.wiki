@@ -1,27 +1,27 @@
 > Previous page: [Known Errors](Errors) - Next page: [Assembly of parts](Assembly-of-parts)
 
-These instructions are for Version 3 of the NodeMCU (identification described in [previous article](EN-Installing-firmware)). In Version 1 and Version 2  you have to use _VIN_ and _GND_ next to the MicroUSB connection, instead of _VU_ and _G_. 
-
-**!! Important !! Firmware has to be installed before using the SDS011.** Only then will the outputs have defined levels. 
+These instructions are for Version 3 of the NodeMCU (identification described in [previous article](EN-Installing-firmware)). In Version 1 and Version 2, you have to use _VIN_ and _GND_ next to the MicroUSB connection, instead of _VU_ and _G_.  
 
 # Circuit diagram
-Below the circuit diagram of how to connect NodeMCU, SDS011, DHT22. It's recommended to use Jumper wires (DuPont cables) of approx. 20cm length - see shopping list. Optionally and also proven more successful with installs is to also connect Pin1 of the DHT22 to 5V (VU). For example with a Y-DuPont cable - see [Assembly of parts](EN-Assembly-of-parts). 
+Below is the circuit diagram of how to connect the NodeMCU, PMS5003, GSM, status LEDs and DHT22. Optionally, and also proven more successful with installs, is to also connect Pin1 of the DHT22 to 5V (VU). 
 
-![Circuit diagram SDS011 + DHT22](https://raw.githubusercontent.com/opendata-stuttgart/meta/master/files/nodemcu-v3-schaltplan-sds011.jpg)
+![AQ_sensors_GSM_sch](https://github.com/CodeForAfrica/sensors.AFRICA-AQ-sensors-software/assets/28044355/a0ac0ecc-1d49-4983-a47c-64d3c0590c84)
+
 
 # Connections
-## Connections SDS011
-The pins are listed from _right_ to _left_. When connecting the cables, make sure the connectors are actually on the pins, since DuPont plugs fit in-between as well. 
+## Connections PMS5003
+The pins are listed from _right_ to _left_. 
 
-|SDS011 pin|NodeMCU pin|
+|PMS5003 pin|NodeMCU pin|
 |---|---|
-|1|D1 (GPIO5)|
-|2|D2 (GPIO4)|
-|3|GND|
-|4|unused|
-|5|VU|
+|1|unused|
+|2|unused|
+|3|unused|
+|4|D1 (GPIO5)|
+|5|D2 (GPIO4)|
 |6|unused|
-|7|unused|
+|7|GND|
+|8|5V|
 
 ## Connections DHT22
 The pins are listed from _left_ to _right_. The grid is front-facing. 
@@ -34,27 +34,28 @@ The pins are listed from _left_ to _right_. The grid is front-facing.
 |4|GND|
 
 ## Other sensors and hardware (optional)
-## Connection of the LM2596 DC step down voltage regulator
-(Only if your power source provides ~ 2A and V > 4.4)
 
-|LM2596 pin|NodeMCU pin|
-|---|---|
-|LM2596 IN+|Vin (NodeMCU v1, v2) /VU (NodeMCU v3) |
-|LM2596 IN-|Pin GND |
-
-## Connections Sim800l breakout module
+## Connections Sim800l
 The pins are listed from _left_ to _right_. The grid is front-facing. 
 
 |Sim800l pin|NodeMCU pin|
 |---|---|
-|GND|OUT- LM2596|
+|GND|GND|
 |TXD|Pin D5 (GPIO14) |
 |RXD|Pin D6 (GPIO12)|
 |RST|Pin D8 (GPIO18)|
-|Vcc|OUT+ LM2596|
+|Vcc|3.3V|
 |NET|unused|
 
-Please ensure that you power the Sim800l module with an LM2596 DC Step Down Voltage Regulator to avoid damage to the module. In production also ensure your power source can provide at least 2A of current to the GSM module.
+In production also ensure your power source can provide at least 2A of current to the GSM module.
+
+### Connections Status_LEDs
+|LED pin|NodeMCU pin|
+|---|---|
+|1|PMS_LED cathode (+)|D3|
+|2|PMS_LED anode (-)|GND|
+|3|DHT_LED cathode (+)|D4 (GPIO14)|
+|4|DHT_LED anode (-)|GND|
 
 ### Connections PPD42NS
 The pins are listed from _right_ to _left_.
