@@ -54,30 +54,35 @@ Here we show how to compile the firmware yourself and upload it to the NodeMCU.
 [repository as archive]: https://github.com/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/releases
 
 ## VARIANT 2 Command line
-In this variant we will use the command line tool _esptool_, which came with the Arduino IDE installation. 
+In this variant, we will use the command line tool, _esptool_. 
 
-4. Download the [compiled firmware](https://www.madavi.de/sensor/update/data/latest_en.bin) in English or [another language](https://www.madavi.de/sensor/update/data/)
+4. Access the compiled firmware, in your preferred language, from the <kbd>builds</kbd> subfolder of the <kbd>airrohr-firmware</kbd> folder.
 5. Open a command prompt or terminal in your operating system.
-6. Paths below may differ due a different version number - also the location of the esptool might have changed with your installation:
-    * Windows: `"%USERPROFILE%\AppData\Local\Arduino15\packages\esp8266\tools\esptool\0.4.13\esptool.exe" -vv -cd nodemcu -cb 57600 -ca 0x00000 -cp COM11 -cf "_PATH-TO-DOWNLOADED-FIRMWARE-FILE_"` 
+6. Paths below may differ due to different version numbers - also the location of the esptool might have changed with your installation:
+    * Windows: `"PATH-TO-ESPTOOL" -vv -cd nodemcu -cb 57600 -ca 0x00000 -cp COM11 -cf "_PATH-TO-DOWNLOADED-FIRMWARE-FILE_"` 
       * Change the port after`-cp` to yours 
       * Use quotation marks as documented
     * Linux/MacOS: `$PATH-TO-ESPTOOL -vv -cd nodemcu -cb 57600 -ca 0x00000 -cp $USBPORT -cf $BINARY` 
-      * `$PATH-TO-ESPTOOL` mit look something like `~/Library/Arduino15/packages/esp8266/tools/esptool/0.4.13/esptool` or `~/.arduino15/packages/esp8266/tools/esptool/0.4.13/esptool` 
       * `$USBPORT` might look like something like this `/dev/cu.wchusbserial1410` or `/dev/ttyUSB0` 
       * `$BINARY` is the path to the binary, eg. `latest_en.bin` or `sensors-software/airrohr-firmware/airrohr-firmware.ino.nodemcu.bin`  
 
 # Deleting the configuration
 
-For Linux, yet untested with MacOs, there's a script to delete the config [here](https://github.com/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/tree/develop/utils/flash).
+For Linux, yet untested with macOS, there's a script to delete the config [here](https://github.com/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/tree/develop/utils/flash).
 
 ## rm config VARIANT 1
 You can delete the config with Arduino IDE and the [ESP8266fs Plugin](https://github.com/esp8266/arduino-esp8266fs-plugin). After installing and executing the plugin, you'll have to confirm that you want to upload an _empty_ SPIFFS image. The upload process (3 MB) might take a while. Once finished, the NodeMCU can be restarted.  
+You can also delete the config with Visual Studio Code and PlatformIO by:
+* opening the terminal on VSCode.
+* navigating to the root directory of the project in the terminal
+* running <kbd>platformio run --target erase</kbd> to erase the flash
+* waiting for the erase process to complete. 
+Once this process is complete, the flash is now erased, and the NodeMCU flash memory should be now empty.
   
 ## rm config VARIANT 2
-Download [this image file](https://github.com/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/blob/develop/airrohr-firmware/ppd42ns-wificonfig-ppd-sds-dht.spiffs.bin) and use the esptool similar to [VARIANT 2](#variant-2-command-line), but with these modifications: 
+Download [this image file](https://github.com/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/blob/develop/airrohr-firmware/ppd42ns-wificonfig-ppd-sds-dht.spiffs.bin) and use the esptool, similar to [VARIANT 2](#variant-2-command-line), but with these modifications: 
 * change `-ca 0x00000` to `-ca 0x100000` 
-* change path to just downloaded file. See above mentioned [script](https://github.com/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/tree/develop/utils/flash).
+* change the path to match that of the downloaded file. See above mentioned [script](https://github.com/CodeForAfricaLabs/sensors.AFRICA-AQ-sensors-software/tree/develop/utils/flash).
 
-# Testing sensor activity
-In Arduino IDE activate <kbd>Tools</kbd> → <kbd>Serial Montior</kbd> to review debug information via USB. The output can be read at a baud rate of 9600. Errors such as WLAN login failures or unsuccessful upload of data can be monitored here. 
+# Testing sensor activity 
+In Visual Studio code, activate the PlatformIO extension. In the toolbar, click on the plug symbol button/ <kbd>PlatformIO: Serial Monitor</kbd>. The output, including errors, can be monitored here.
