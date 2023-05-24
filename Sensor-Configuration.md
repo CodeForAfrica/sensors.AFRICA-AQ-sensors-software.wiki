@@ -14,7 +14,7 @@
 If the particulate matter sensor can not connect to the preconfigured WLAN, the sensor itself becomes a hotspot. The name of this hotspot is "particulate matter sensor _chipid_". The chip ID should be noted down on this occasion, as it is needed for the entry in the sensor database. Any Wi-Fi enabled device(tablet, phone, ...) can connect to this hotspot.
 
 #### On PC / Notebook(Windows)
-For the configuration, the sensor should be located near the router so that the WLAN is detected securely. After the configuration, the sensor should then remain active for about half an hour at this location in order to be able to supply itself with possibly existing updates.
+For the configuration, the sensor should be located near the router so that the WLAN is detected securely.
   
 Please follow these steps on PCs / notebooks with Windows for configuration:
 * Open browser(this sometimes blocks if no internet connection works)
