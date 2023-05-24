@@ -2,12 +2,10 @@
   
 ### Pages of the project
 Official project homepage: [sensors.africa](https://sensors.africa)
-Archive of readings: [archive.sensors.africa](https://archive.sensors.africa)
+Archive of readings: [africaopendata.org/organization/sensors-africa](https://africaopendata.org/organization/sensors-africa)
   
 ### Map displays
-* Official map presentation: [map.aq.sensors.africa](http://map.aq.sensors.africa)
-* Card with the SDS011 sensors: WIP :construction: 
-* Map with temperature / humidity: WIP :construction: 
+* Official map presentation: [v2.map.aq.sensors.africa] (https://v2.map.aq.sensors.africa) 
 
 ### Graphical evaluations
 * WIP :construction:
