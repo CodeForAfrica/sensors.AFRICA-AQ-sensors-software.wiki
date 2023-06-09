@@ -22,7 +22,7 @@ All live sensors can be found in our [map dashboard](https://v2.map.aq.sensors.a
 
 Historical data can be found on open.AFRICA [Open data repository](https://africaopendata.org/organization/sensors-africa)
 
-Interactive Grafana dashboard [Grafana dashboard] (https://grafana.aq.sensors.africa/)
+Interactive Grafana dashboard [Grafana dashboard](https://grafana.aq.sensors.africa/)
 
 > Next page [Components supply](Components-supply)
 
